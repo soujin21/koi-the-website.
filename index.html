@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>KOI Thé Cambodia | Golden Bubble Tea &amp; Milk Tea in Phnom Penh (Student Project)</title>
+<meta name="description" content="Student-created brand website for KOI Thé: premium bubble tea, milk tea and golden bubbles for Cambodia. Explore the menu, signature drinks and FAQ.">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KOI Thé Cambodia | Golden Bubble Tea">
+<meta property="og:description" content="Premium bubble tea, milk tea and golden bubbles. A university Branding &amp; SEO/GEO project.">
+<meta property="og:url" content="https://www.example.com/">
+<meta property="og:image" content="https://www.example.com/images/gold%20bubble.jpg">
+<link rel="preload" as="image" href="images/gold%20bubble.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Noto+Sans+Khmer:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+/* Set theme before first paint */
+(function(){var t;try{t=localStorage.getItem('koi-theme')}catch(e){}
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+document.documentElement.dataset.theme=t})();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","name":"KOI Thé","description":"Bubble tea brand. This site is a student-created university project, not the official website.","url":"https://www.example.com/"},
+{"@type":"WebSite","name":"KOI Thé Cambodia (Student Project)","url":"https://www.example.com/","inLanguage":["en","km"]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is KOI Thé?","acceptedAnswer":{"@type":"Answer","text":"KOI Thé is a bubble tea brand known for freshly brewed tea drinks, creamy milk tea and golden bubbles. This website is a university student project."}},
+{"@type":"Question","name":"What are golden bubbles?","acceptedAnswer":{"@type":"Answer","text":"Golden bubbles are chewy tapioca-style pearls with a warm golden colour and a sweet taste, served in tea drinks."}},
+{"@type":"Question","name":"Where can I find KOI Thé in Phnom Penh?","acceptedAnswer":{"@type":"Answer","text":"Check the official KOI Thé Cambodia channels and Google Maps for verified store locations and opening hours."}}]}]}
+</script>
+<style>
+:root{
+  --gold:#E3A817;--gold-light:#F6CA4E;--gold-dark:#B8820A;
+  --r:22px;
+  --bg:#FBF5E8;--alt:#FFFFFF;--surface:#FFFFFF;--text:#36302A;--head:#141210;
+  --border:#EADFC8;--price:#B8820A;--deep:#12100E;--deep-card:#1C1916;
+  --pill-bg:#141210;--pill-fg:#E3A817;--input-border:#D9CDB0;
+  --shadow:0 12px 32px -8px rgba(20,18,16,.08);
+  --shadow-hover:0 20px 40px -10px rgba(227,168,23,.22);
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#12100E;--alt:#171411;--surface:#1F1B17;--text:#E6DCCB;--head:#FFFFFF;
+  --border:#342E27;--price:#F4BE35;--deep:#0A0807;--deep-card:#181512;
+  --pill-bg:#E3A817;--pill-fg:#141210;--input-border:#443C33;
+  --shadow:0 12px 32px -8px rgba(0,0,0,.45);
+  --shadow-hover:0 20px 40px -10px rgba(227,168,23,.18);
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans','Noto Sans Khmer',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.68;font-size:16.5px;transition:background .3s,color .3s;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Bricolage Grotesque','Noto Sans Khmer',Georgia,sans-serif;line-height:1.12;color:var(--head);letter-spacing:-0.02em}
+html[lang="km"] body{line-height:1.95;font-family:'Noto Sans Khmer','DM Sans',system-ui,sans-serif}
+html[lang="km"] h1,html[lang="km"] h2,html[lang="km"] h3{font-family:'Noto Sans Khmer',sans-serif;line-height:1.45;letter-spacing:0}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:96px 0;position:relative}
+section.alt{background:var(--alt)}
+
+/* Photo fallback if a file is missing */
+.noimg{background:linear-gradient(135deg,var(--gold-light),var(--gold-dark))!important}
+
+/* Section headers */
+.sec-head{max-width:640px;margin-bottom:48px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--price);margin-bottom:12px}
+.dark-sec .eyebrow{color:var(--gold)}
+.eyebrow::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+h2{font-size:clamp(2.1rem,4.2vw,3.1rem);margin-bottom:16px}
+.lead{font-size:1.08rem;opacity:.9}
+
+/* Navigation */
+nav{position:sticky;top:0;z-index:40;background:rgba(18,16,14,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(227,168,23,.15)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:inline-flex;align-items:center;gap:10px;font-family:'Bricolage Grotesque';font-weight:800;font-size:1.55rem;color:#fff;text-decoration:none}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--gold-light),var(--gold-dark));color:#141210;display:grid;place-items:center;font-weight:800;font-size:1.1rem}
+.logo span{color:var(--gold)}
+.logo .logo-mark{color:#141210}
+nav ul{display:flex;gap:22px;list-style:none;padding:0}
+nav ul a{color:#EAE3D5;text-decoration:none;font-size:.9rem;font-weight:500;transition:color .2s;padding:4px 0}
+nav ul a:hover{color:var(--gold)}
+.actions{display:flex;align-items:center;gap:10px}
+#theme,#burger,#lang{background:rgba(255,255,255,.05);border:1.5px solid rgba(227,168,23,.45);color:var(--gold);cursor:pointer;border-radius:99px;height:40px;line-height:1;font:inherit;transition:all .2s}
+#theme{width:40px;font-size:1.15rem}
+#lang{padding:0 15px;font-weight:700;font-size:.88rem}
+#theme:hover,#lang:hover,#burger:hover{background:var(--gold);color:#141210;border-color:var(--gold)}
+#burger{display:none;width:40px;font-size:1.45rem}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 30px;border-radius:99px;background:linear-gradient(135deg,var(--gold-light),var(--gold));color:#141210;text-decoration:none;border:2px solid var(--gold);cursor:pointer;font:inherit;font-weight:700;transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(227,168,23,.35)}
+.btn.outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.btn.outline:hover{border-color:var(--gold);color:var(--gold);background:rgba(227,168,23,.08);box-shadow:none}
+.btn.dark{background:#141210;color:var(--gold);border-color:#141210}
+.btn.dark:hover{background:#26221E;box-shadow:0 10px 24px rgba(0,0,0,.2)}
+
+/* Hero */
+.hero{background:radial-gradient(circle at 78% 45%, rgba(227,168,23,.24) 0%, rgba(18,16,14,0) 55%), var(--deep);color:#fff;padding:84px 0 104px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:99px;background:rgba(227,168,23,.14);border:1px solid rgba(227,168,23,.35);color:var(--gold-light);font-size:.82rem;font-weight:700;margin-bottom:20px}
+.hero h1{color:#fff;font-size:clamp(2.7rem,5.8vw,4.7rem);margin-bottom:22px}
+html[lang="km"] .hero h1{font-size:clamp(2.2rem,5vw,3.7rem)}
+.hero h1 span{color:var(--gold);display:inline-block}
+.hero p.hero-sub{max-width:48ch;color:#D6CFC2;font-size:1.12rem;margin-bottom:32px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero-stats{display:flex;gap:32px;margin-top:42px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12);flex-wrap:wrap}
+.stat strong{display:block;font-family:'Bricolage Grotesque';font-size:1.5rem;color:var(--gold)}
+.stat span{font-size:.84rem;color:#B5ADA0}
+.hero-media{position:relative;display:grid;place-items:center;padding:20px}
+.hero-media::before,.hero-media::after{content:"";position:absolute;border-radius:50%;border:2px solid rgba(227,168,23,.28)}
+.hero-media::before{width:112%;aspect-ratio:1;max-width:520px}
+.hero-media::after{width:88%;aspect-ratio:1;max-width:410px;border-style:dashed;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-frame{position:relative;z-index:2;width:100%;max-width:380px;aspect-ratio:4/5;border-radius:28px;overflow:hidden;border:2px solid rgba(227,168,23,.55);box-shadow:0 30px 60px rgba(0,0,0,.6);background:#1C1916}
+.hero-frame img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.hero-frame:hover img{transform:scale(1.05)}
+.hero-float-card{position:absolute;bottom:16px;left:16px;right:16px;background:rgba(18,16,14,.86);backdrop-filter:blur(10px);border:1px solid rgba(227,168,23,.35);border-radius:16px;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hero-float-card strong{color:var(--gold);display:block;font-size:.98rem}
+.hero-float-card span{color:#D6CFC2;font-size:.82rem}
+.hero-pill{background:var(--gold);color:#141210!important;font-weight:800;font-size:.78rem!important;padding:5px 12px;border-radius:99px;white-space:nowrap}
+.note{font-size:.84rem;opacity:.75;margin-top:20px}
+
+/* Cards */
+.grid{display:grid;gap:24px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--surface);border-radius:var(--r);padding:30px;border:1px solid var(--border);box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--gold)}
+.card h3{font-size:1.32rem;margin-bottom:10px}
+.icon-box{width:48px;height:48px;border-radius:14px;background:rgba(227,168,23,.14);color:var(--price);display:grid;place-items:center;margin-bottom:18px;font-weight:800}
+.dark-sec{background:var(--deep);color:#D6CFC2}
+.dark-sec h2,.dark-sec h3{color:#fff}
+.dark-sec .card{background:var(--deep-card);border-color:#2E2923;box-shadow:none}
+.dark-sec .card:hover{border-color:var(--gold)}
+
+/* About */
+.story-box{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:34px;margin-bottom:32px;box-shadow:var(--shadow)}
+.story-photo{aspect-ratio:4/3;border-radius:18px;overflow:hidden;border:1px solid var(--border);background:var(--bg)}
+.story-photo img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.story-photo:hover img{transform:scale(1.04)}
+.story-pillars{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.pillar{background:var(--bg);padding:14px 16px;border-radius:14px;border:1px solid var(--border)}
+.pillar strong{display:block;color:var(--head);font-family:'Bricolage Grotesque';font-size:1rem;margin-bottom:3px}
+.pillar span{font-size:.85rem;opacity:.85}
+
+/* Menu */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.filters button{padding:10px 22px;border-radius:99px;border:1.5px solid var(--border);background:var(--surface);color:var(--head);font:inherit;font-weight:700;font-size:.92rem;cursor:pointer;transition:all .2s}
+.filters button:hover{border-color:var(--gold)}
+.filters button[aria-pressed=true]{background:var(--pill-bg);color:var(--pill-fg);border-color:var(--pill-bg)}
+.drink{display:flex;flex-direction:column;padding:0;overflow:hidden;cursor:pointer}
+.drink-photo{aspect-ratio:1/1;width:100%;overflow:hidden;background:var(--bg);position:relative;border-bottom:1px solid var(--border)}
+.drink-photo img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.drink:hover .drink-photo img{transform:scale(1.07)}
+.drink-cat-badge{position:absolute;top:12px;left:12px;background:rgba(18,16,14,.84);backdrop-filter:blur(6px);color:var(--gold);font-size:.74rem;font-weight:700;padding:4px 10px;border-radius:99px;text-transform:uppercase;letter-spacing:.05em}
+.drink-meta{padding:22px 24px 24px;flex:1;display:flex;flex-direction:column;justify-content:space-between}
+.drink-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:8px}
+.drink h3{font-size:1.22rem;margin:0}
+.price{font-weight:800;color:var(--price);font-family:'Bricolage Grotesque';font-size:1.15rem;white-space:nowrap}
+.drink p{font-size:.93rem;opacity:.88;margin-bottom:14px}
+.customize-hint{font-size:.84rem;font-weight:700;color:var(--price);display:inline-flex;align-items:center;gap:4px}
+
+/* Signature */
+.sig-card{position:relative;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.sig-img{aspect-ratio:4/5;width:100%;overflow:hidden;background:#141210}
+.sig-img img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.sig-card:hover .sig-img img{transform:scale(1.05)}
+.sig-body{padding:26px 28px 28px;flex:1;display:flex;flex-direction:column;justify-content:space-between}
+.tag{display:inline-block;align-self:flex-start;background:linear-gradient(135deg,var(--gold-light),var(--gold));color:#141210;font-size:.76rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:4px 12px;border-radius:99px;margin-bottom:12px}
+.sig-note{margin-top:18px;padding-top:14px;border-top:1px solid #2E2923;font-size:.86rem;color:var(--gold-light);display:flex;justify-content:space-between;gap:10px}
+
+/* Journey */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;list-style:none;padding:0}
+.steps li{background:var(--deep-card);border-radius:var(--r);padding:26px 22px;border:1px solid #2E2923;transition:transform .25s,border-color .25s}
+.steps li:hover{transform:translateY(-4px);border-color:var(--gold)}
+.step-num{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--gold);color:#141210;font-family:'Bricolage Grotesque';font-weight:800;font-size:1rem;margin-bottom:16px}
+.steps h3{font-size:1.2rem;margin-bottom:8px}
+.steps span{font-size:.92rem;color:#C7BFB2;display:block}
+
+/* Gallery (bento layout) */
+.gallery{grid-template-columns:repeat(4,1fr);grid-auto-rows:230px}
+.tile{border-radius:var(--r);position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;border:1px solid var(--border);box-shadow:var(--shadow);background:#1C1916;cursor:zoom-in;transition:transform .3s,border-color .3s}
+.tile.big{grid-column:span 2;grid-row:span 2}
+.tile:hover{transform:translateY(-6px);border-color:var(--gold)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
+.tile:hover img{transform:scale(1.07)}
+.tile-label{position:relative;z-index:2;background:rgba(18,16,14,.86);backdrop-filter:blur(8px);color:#fff;padding:10px 14px;border-radius:14px;border:1px solid rgba(227,168,23,.3)}
+.tile-label strong{display:block;color:var(--gold);font-size:.98rem}
+.tile-label span{font-size:.8rem;color:#DDD}
+dialog#lightbox{max-width:min(92vw,920px);width:92%;background:#0A0807;color:#fff;padding:14px;border:1px solid rgba(227,168,23,.4);border-radius:24px}
+#lightbox img{width:100%;max-height:76vh;object-fit:contain;border-radius:14px;background:#141210}
+#lightbox .lb-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 6px 2px}
+#lightbox .close-btn{background:#1C1916;color:#fff;border-color:#383129;flex:none}
+
+/* Find us */
+.find-box{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:36px;box-shadow:var(--shadow)}
+.map-visual{aspect-ratio:16/10;border-radius:18px;background:radial-gradient(circle at 50% 50%, rgba(227,168,23,.25), transparent 65%), #181512;border:1px solid #342E27;display:grid;place-items:center;position:relative;overflow:hidden;color:#fff;text-align:center;padding:20px}
+.map-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(227,168,23,.12) 1px, transparent 1px),linear-gradient(90deg, rgba(227,168,23,.12) 1px, transparent 1px);background-size:28px 28px}
+.map-pin{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px}
+.pin-dot{width:46px;height:46px;border-radius:50%;background:var(--gold);color:#141210;display:grid;place-items:center;font-weight:800;box-shadow:0 0 0 10px rgba(227,168,23,.22)}
+
+/* FAQ */
+details{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 24px;margin-bottom:14px;transition:border-color .2s}
+details[open]{border-color:var(--gold)}
+summary{cursor:pointer;font-weight:700;font-size:1.08rem;color:var(--head);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;color:var(--price);font-weight:700;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:12px;opacity:.9}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+form{display:grid;gap:16px}
+label{font-weight:700;font-size:.92rem;display:block;margin-bottom:6px;color:#fff}
+input,textarea{width:100%;padding:13px 16px;border:1.5px solid #383129;border-radius:14px;font:inherit;background:#1A1714;color:#fff;transition:border-color .2s}
+input:focus,textarea:focus{border-color:var(--gold);outline:none}
+.err{color:#FF8A80;font-size:.84rem;min-height:1.1em;margin-top:4px}
+.ok-msg{font-weight:700;color:#7BE3A0;font-size:.95rem}
+.news-card{background:var(--deep-card);border:1px solid #2E2923;border-radius:var(--r);padding:32px}
+.news-card h3{font-size:1.45rem;margin-bottom:10px}
+.news-row{display:flex;gap:10px;margin-top:18px}
+.news-row input{flex:1}
+
+/* Drink modal */
+dialog#drinkModal{border-radius:24px;padding:0;max-width:440px;width:92%;background:var(--surface);color:var(--text);box-shadow:0 28px 60px rgba(0,0,0,.45);border:1px solid var(--border);margin:auto;overflow:hidden}
+dialog::backdrop{background:rgba(10,8,7,.72);backdrop-filter:blur(5px)}
+.modal-photo{aspect-ratio:16/9;background:var(--bg);overflow:hidden}
+.modal-photo img{width:100%;height:100%;object-fit:cover}
+.modal-body{padding:26px 28px 28px}
+.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.close-btn{width:36px;height:36px;border-radius:50%;border:1px solid var(--border);background:var(--bg);color:var(--head);cursor:pointer;font-size:1.2rem}
+.opt-group{margin:18px 0}
+.opt-title{font-weight:700;font-size:.9rem;color:var(--head);margin-bottom:8px;display:block}
+.opt-pills{display:flex;flex-wrap:wrap;gap:8px}
+.opt-pills button{padding:7px 14px;border-radius:99px;border:1.5px solid var(--border);background:var(--bg);color:var(--text);font:inherit;font-size:.85rem;font-weight:600;cursor:pointer}
+.opt-pills button.active{background:var(--gold);color:#141210;border-color:var(--gold)}
+
+/* Footer */
+footer{background:#0B0908;color:#B5ADA0;padding:64px 0 36px;font-size:.92rem;border-top:1px solid #24201B}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;padding-bottom:36px;border-bottom:1px solid #24201B}
+.foot-links{list-style:none;padding:0;display:grid;gap:10px}
+.foot-links a{text-decoration:none;transition:color .2s}
+.foot-links a:hover{color:var(--gold)}
+.credit{margin-top:12px;font-size:.84rem;opacity:.8}
+.foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding-top:24px;font-size:.85rem}
+.top-btn{padding:8px 16px;border-radius:99px;border:1px solid #383129;color:var(--gold);text-decoration:none;font-weight:700}
+.top-btn:hover{background:var(--gold);color:#141210}
+
+@media(max-width:1024px){
+  .hero .wrap,.story-box,.find-box,.contact-grid,.foot-grid{grid-template-columns:1fr}
+  #burger{display:block}
+  nav ul{display:none;position:absolute;top:72px;left:0;right:0;background:#12100E;flex-direction:column;padding:20px 24px;border-bottom:1px solid #2E2923}
+  nav ul.open{display:flex}
+  .news-row{flex-direction:column}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+  .gallery{grid-template-columns:1fr;grid-auto-rows:260px}
+  .tile.big{grid-column:auto;grid-row:span 1}
+  section{padding:72px 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main navigation">
+  <div class="wrap">
+    <a class="logo" href="#home"><span class="logo-mark">K</span>KOI <span>Thé</span></a>
+    <ul id="links">
+      <li><a href="#about" data-i18n="nav_about">About</a></li>
+      <li><a href="#menu" data-i18n="nav_menu">Menu</a></li>
+      <li><a href="#signature" data-i18n="nav_sig">Signature</a></li>
+      <li><a href="#why" data-i18n="nav_why">Why KOI Thé</a></li>
+      <li><a href="#experience" data-i18n="nav_exp">Experience</a></li>
+      <li><a href="#gallery" data-i18n="nav_gal">Gallery</a></li>
+      <li><a href="#find" data-i18n="nav_find">Find Us</a></li>
+      <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
+      <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+    </ul>
+    <div class="actions">
+      <button id="lang" aria-label="Switch language to Khmer">ខ្មែរ</button>
+      <button id="theme" aria-label="Switch to dark mode" title="Switch theme">☾</button>
+      <button id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <div class="hero-badge" data-i18n="hero_badge">✦ Phnom Penh Concept Showcase</div>
+      <h1 data-i18n="h1">A Little Happiness in Every <span>Golden</span> Sip.</h1>
+      <p class="hero-sub" data-i18n="hero_p">KOI Thé brings freshly brewed tea, velvety milk tea, and chewy golden bubbles to Cambodia. Explore our interactive menu and brand story.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#menu" data-i18n="btn_menu">Explore Our Menu</a>
+        <a class="btn outline" href="#about" data-i18n="btn_story">Discover Our Story</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong data-i18n="st1_n">Fresh</strong><span data-i18n="st1">Brewed Tea Drinks</span></div>
+        <div class="stat"><strong>Golden</strong><span data-i18n="st2">Signature Bubbles</span></div>
+        <div class="stat"><strong>0%–100%</strong><span data-i18n="st3">Custom Sugar &amp; Ice</span></div>
+      </div>
+      <p class="note" data-i18n="hero_note">Student-created brand project for a university Branding &amp; SEO/GEO assignment. Not the official KOI Thé website.</p>
+    </div>
+
+    <div class="hero-media">
+      <div class="hero-frame">
+        <img src="images/gold%20bubble.jpg" alt="KOI Thé golden bubble milk tea" fetchpriority="high">
+        <div class="hero-float-card">
+          <div>
+            <strong data-i18n="hero_card_h">Golden Bubble Milk Tea</strong>
+            <span data-i18n="hero_card_p">Freshly brewed tea · Chewy golden pearls</span>
+          </div>
+          <span class="hero-pill" data-i18n="hero_card_tag">Signature</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" data-i18n="about_eye">Brand Story</span>
+        <h2 data-i18n="about_h">Crafted around tea culture &amp; warmth.</h2>
+        <p class="lead" data-i18n="about_p">KOI Thé is a popular bubble tea brand across Asia. In this branding showcase, we position KOI Thé for Cambodia's young, style-conscious generation.</p>
+      </div>
+
+      <div class="story-box">
+        <div class="story-photo">
+          <img src="images/koi%20envorimrnt.jpg" alt="Inside a KOI Thé store, the warm KOI Thé environment" loading="lazy">
+        </div>
+        <div>
+          <h3 style="font-size:1.55rem;margin-bottom:12px" data-i18n="story_h">From Tea Leaves to Golden Pearls</h3>
+          <p style="margin-bottom:14px" data-i18n="story_p1">Every cup begins with tea, brewed fresh and served with care for an aroma that is smooth and never harsh.</p>
+          <p data-i18n="story_p2">Paired with signature golden bubbles, each drink balances texture, sweetness and modern café style.</p>
+          <div class="story-pillars">
+            <div class="pillar"><strong data-i18n="pil1_h">Tea Heritage</strong><span data-i18n="pil1_p">Traditional brewing meets modern café culture.</span></div>
+            <div class="pillar"><strong data-i18n="pil2_h">Golden Standard</strong><span data-i18n="pil2_p">Iconic golden pearls with a soft, chewy bounce.</span></div>
+            <div class="pillar"><strong data-i18n="pil3_h">Made to Order</strong><span data-i18n="pil3_p">Tailored ice and sweetness for every guest.</span></div>
+            <div class="pillar"><strong data-i18n="pil4_h">Youth Lifestyle</strong><span data-i18n="pil4_p">A welcoming hangout spot in Phnom Penh.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid g3">
+        <div class="card"><div class="icon-box">✦</div><h3 data-i18n="mission_h">Mission</h3><p data-i18n="mission_p">Serve freshly brewed tea drinks that feel premium, comforting, and easy to enjoy every day.</p></div>
+        <div class="card"><div class="icon-box">◈</div><h3 data-i18n="vision_h">Vision</h3><p data-i18n="vision_p">Be the most loved and trusted bubble tea destination for young people in Cambodia.</p></div>
+        <div class="card"><div class="icon-box">❖</div><h3 data-i18n="values_h">Values</h3><p data-i18n="values_p">Quality ingredients, genuine hospitality, stylish design, and consistency in every cup.</p></div>
+      </div>
+      <p class="note" data-i18n="about_note">Mission, vision, and brand narrative are student-written for this academic project.</p>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" data-i18n="menu_eye">Interactive Menu</span>
+        <h2 data-i18n="menu_h">Explore our drinks</h2>
+        <p class="lead" data-i18n="menu_p">Filter by category or click any drink card to customize sugar and ice levels. Prices in USD are illustrative for this project.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter menu">
+        <button aria-pressed="true" data-f="all" data-i18n="f_all">All Drinks</button>
+        <button aria-pressed="false" data-f="gold" data-i18n="f_gold">Golden Bubble</button>
+        <button aria-pressed="false" data-f="milk" data-i18n="f_milk">Milk Tea</button>
+        <button aria-pressed="false" data-f="treat" data-i18n="f_treat">Chocolate &amp; Treats</button>
+        <button aria-pressed="false" data-f="fruit" data-i18n="f_fruit">Fruit &amp; Tea</button>
+      </div>
+      <div class="grid g3" id="drinks"></div>
+    </div>
+  </section>
+
+  <!-- SIGNATURE -->
+  <section id="signature" class="dark-sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" data-i18n="sig_eye">Signature Selection</span>
+        <h2 data-i18n="sig_h">What defines the KOI Thé experience</h2>
+        <p class="lead" data-i18n="sig_p">Three standout creations: golden bubbles, fresh passion fruit and rich chocolate.</p>
+      </div>
+      <div class="grid g3">
+        <div class="card sig-card">
+          <div class="sig-img"><img src="images/gold%20bubble.jpg" alt="Golden Bubble Milk Tea with chewy golden pearls" loading="lazy"></div>
+          <div class="sig-body">
+            <div>
+              <span class="tag" data-i18n="tag1">Most Popular</span>
+              <h3 data-i18n="s1_h">Golden Bubble Milk Tea</h3>
+              <p data-i18n="s1_p">Creamy milk tea layered with chewy golden pearls, served fresh to order.</p>
+            </div>
+            <div class="sig-note"><span data-i18n="s1_rec">Best at: 70% Sugar · Less Ice</span><strong>$3.20*</strong></div>
+          </div>
+        </div>
+        <div class="card sig-card">
+          <div class="sig-img"><img src="images/passion.jpg" alt="Fresh passion fruit tea" loading="lazy"></div>
+          <div class="sig-body">
+            <div>
+              <span class="tag" data-i18n="tag2">Fresh &amp; Fruity</span>
+              <h3 data-i18n="s2_h">Passion Fruit Tea</h3>
+              <p data-i18n="s2_p">A bright, cold tea with a sweet and tangy passion fruit taste.</p>
+            </div>
+            <div class="sig-note"><span data-i18n="s2_rec">Best at: 50% Sugar · Regular Ice</span><strong>$2.90*</strong></div>
+          </div>
+        </div>
+        <div class="card sig-card">
+          <div class="sig-img"><img src="images/chocolate.jpg" alt="Rich chocolate milk tea" loading="lazy"></div>
+          <div class="sig-body">
+            <div>
+              <span class="tag" data-i18n="tag3">Rich &amp; Creamy</span>
+              <h3 data-i18n="s3_h">Chocolate Milk Tea</h3>
+              <p data-i18n="s3_p">Deep chocolate flavour blended into smooth, creamy milk tea.</p>
+            </div>
+            <div class="sig-note"><span data-i18n="s3_rec">Best at: 50% Sugar · Less Ice</span><strong>$3.40*</strong></div>
+          </div>
+        </div>
+      </div>
+      <p class="note" data-i18n="sig_disclaimer">*Illustrative student-project pricing.</p>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" data-i18n="why_eye">Competitive Edge</span>
+        <h2 data-i18n="why_h">Why choose KOI Thé?</h2>
+        <p class="lead" data-i18n="why_p">Four brand pillars that set KOI Thé apart in a crowded beverage market.</p>
+      </div>
+      <div class="grid g4">
+        <div class="card"><div class="icon-box">★</div><h3 data-i18n="w1_h">Distinctive Identity</h3><p data-i18n="w1_p">A timeless gold, black, and warm cream visual system that feels upscale yet approachable.</p></div>
+        <div class="card"><div class="icon-box">♨</div><h3 data-i18n="w2_h">Tea Quality Focus</h3><p data-i18n="w2_p">Freshly brewed tea and carefully prepared toppings for a consistent taste in every cup.</p></div>
+        <div class="card"><div class="icon-box">◎</div><h3 data-i18n="w3_h">Signature Pearls</h3><p data-i18n="w3_p">Iconic golden bubbles with a warm look and a soft, chewy bite.</p></div>
+        <div class="card"><div class="icon-box">♥</div><h3 data-i18n="w4_h">Social &amp; Shareable</h3><p data-i18n="w4_p">Designed for students, friends, and café lovers who value both taste and presentation.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="dark-sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" data-i18n="exp_eye">Brand Experience</span>
+        <h2 data-i18n="exp_h">The 5-stage customer journey</h2>
+        <p class="lead" data-i18n="exp_p">How young consumers in Cambodia discover, experience, and advocate for KOI Thé.</p>
+      </div>
+      <ol class="steps">
+        <li><div class="step-num">01</div><h3 data-i18n="e1_h">Awareness</h3><span data-i18n="e1_p">Customers discover KOI Thé through TikTok, Instagram, and local search.</span></li>
+        <li><div class="step-num">02</div><h3 data-i18n="e2_h">Interest</h3><span data-i18n="e2_p">They explore signature golden bubble drinks and customize sweetness levels.</span></li>
+        <li><div class="step-num">03</div><h3 data-i18n="e3_h">Purchase</h3><span data-i18n="e3_p">They visit a Phnom Penh store or order via delivery apps with ease.</span></li>
+        <li><div class="step-num">04</div><h3 data-i18n="e4_h">Experience</h3><span data-i18n="e4_p">They enjoy the sleek cup design, warm service, and balanced tea flavour.</span></li>
+        <li><div class="step-num">05</div><h3 data-i18n="e5_h">Loyalty</h3><span data-i18n="e5_p">They share photos with friends, return weekly, and become brand fans.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" data-i18n="gal_eye">Visual Showcase</span>
+        <h2 data-i18n="gal_h">Brand gallery</h2>
+        <p class="lead" data-i18n="gal_p">A closer look at KOI Thé drinks, treats and everyday moments. Click a photo to enlarge it.</p>
+      </div>
+      <div class="grid gallery">
+        <div class="tile big" tabindex="0" role="button" aria-label="Open photo">
+          <img src="images/koi%20envorimrnt.jpg" alt="KOI Thé store environment" loading="lazy">
+          <div class="tile-label"><strong data-i18n="g1">Store Atmosphere</strong><span data-i18n="g1_s">Inside the KOI Thé experience</span></div>
+        </div>
+        <div class="tile" tabindex="0" role="button" aria-label="Open photo">
+          <img src="images/koi%20model.jpg" alt="KOI Thé brand model enjoying a drink" loading="lazy">
+          <div class="tile-label"><strong data-i18n="g2">The KOI Look</strong><span data-i18n="g2_s">Style meets tea culture</span></div>
+        </div>
+        <div class="tile" tabindex="0" role="button" aria-label="Open photo">
+          <img src="images/gold%20milk%20tea.jpg" alt="KOI Thé golden milk tea" loading="lazy">
+          <div class="tile-label"><strong data-i18n="g3">Golden Milk Tea</strong><span data-i18n="g3_s">A warm golden colour</span></div>
+        </div>
+        <div class="tile" tabindex="0" role="button" aria-label="Open photo">
+          <img src="images/ice%20cream.jpg" alt="KOI Thé ice cream drink" loading="lazy">
+          <div class="tile-label"><strong data-i18n="g4">Sweet Treats</strong><span data-i18n="g4_s">Ice cream &amp; chocolate</span></div>
+        </div>
+        <div class="tile" tabindex="0" role="button" aria-label="Open photo">
+          <img src="images/tea.jpg" alt="Fresh KOI Thé tea" loading="lazy">
+          <div class="tile-label"><strong data-i18n="g5">Fresh Tea</strong><span data-i18n="g5_s">Light and refreshing</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIND US -->
+  <section id="find" class="alt">
+    <div class="wrap">
+      <div class="find-box">
+        <div>
+          <span class="eyebrow" data-i18n="find_eye">Phnom Penh Market</span>
+          <h2 data-i18n="find_h">Find KOI Thé near you</h2>
+          <p style="margin-bottom:24px" data-i18n="find_p">Because this is a university project, we do not list unverified street addresses. Use Google Maps or official KOI Thé Cambodia channels to find verified branches and hours across Phnom Penh.</p>
+          <a class="btn dark" href="https://www.google.com/maps/search/KOI+Th%C3%A9+Phnom+Penh" target="_blank" rel="noopener" data-i18n="find_btn">Find Your Nearest Store ↗</a>
+        </div>
+        <div class="map-visual" role="img" aria-label="Map placeholder for Phnom Penh">
+          <div class="map-grid"></div>
+          <div class="map-pin">
+            <div class="pin-dot">KOI</div>
+            <strong style="font-size:1.1rem" data-i18n="map_title">Phnom Penh, Cambodia</strong>
+            <span style="font-size:.85rem;color:#C7BFB2" data-i18n="map_sub">Click the button to open a live Google Maps search</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" data-i18n="faq_eye">Questions &amp; Answers</span>
+        <h2 data-i18n="faq_h">Frequently asked questions</h2>
+      </div>
+      <details open><summary data-i18n="q1">What is KOI Thé?</summary><p data-i18n="a1">KOI Thé is a bubble tea brand known for freshly brewed tea drinks, creamy milk tea, and golden bubbles. This site is a university student project.</p></details>
+      <details><summary data-i18n="q2">What are golden bubbles?</summary><p data-i18n="a2">Chewy tapioca-style pearls with a warm golden colour and a sweet taste, served in tea drinks.</p></details>
+      <details><summary data-i18n="q3">Can I customize sugar and ice levels?</summary><p data-i18n="a3">Yes! Guests can typically choose sugar levels (0%, 25%, 50%, 70%, 100%) and ice levels to match their taste.</p></details>
+      <details><summary data-i18n="q4">What are the most popular drinks?</summary><p data-i18n="a4">Our featured student-project picks are Golden Bubble Milk Tea, Passion Fruit Tea, and Chocolate Milk Tea.</p></details>
+      <details><summary data-i18n="q5">Where can I find KOI Thé in Phnom Penh?</summary><p data-i18n="a5">Use the official KOI Thé Cambodia social channels and Google Maps to confirm verified locations and opening hours.</p></details>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="dark-sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" data-i18n="c_eye">Get in Touch</span>
+        <h2 data-i18n="c_h">Contact &amp; updates</h2>
+        <p class="lead" data-i18n="c_p">Demo forms for this university Branding assignment. No personal data is stored or transmitted.</p>
+      </div>
+      <div class="contact-grid">
+        <form id="form" novalidate>
+          <div><label for="n" data-i18n="c_name">Your Name</label><input id="n" autocomplete="name" placeholder="Sokha Chan"><div class="err" id="en"></div></div>
+          <div><label for="e" data-i18n="c_email">Email Address</label><input id="e" type="email" autocomplete="email" placeholder="you@example.com"><div class="err" id="ee"></div></div>
+          <div><label for="m" data-i18n="c_msg">Message</label><textarea id="m" rows="4" placeholder="Ask about our menu or branding project..."></textarea><div class="err" id="em"></div></div>
+          <div><button class="btn" type="submit" data-i18n="c_send">Send Inquiry</button></div>
+          <p id="ok" class="ok-msg" role="status"></p>
+        </form>
+        <div class="news-card">
+          <span class="tag" data-i18n="news_tag">KOI Club</span>
+          <h3 data-i18n="news_h">Join the Golden Sip list</h3>
+          <p data-i18n="news_p">Subscribe for seasonal drink previews and student project updates.</p>
+          <form id="newsForm" novalidate>
+            <div class="news-row">
+              <input id="ne" type="email" aria-label="Newsletter email" placeholder="student@university.edu.kh">
+              <button class="btn" type="submit" data-i18n="news_btn">Subscribe</button>
+            </div>
+            <div class="err" id="ene"></div>
+            <p id="nok" class="ok-msg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#home" style="margin-bottom:14px"><span class="logo-mark">K</span>KOI <span>Thé</span></a>
+        <p data-i18n="foot">KOI Thé (Student Project): created for a university Branding &amp; Digital Business assignment. KOI Thé is a trademark of its respective owners; this is not an official website. Menu items, prices, and brand copy are illustrative.</p>
+        <p class="credit" data-i18n="credit">Photos: KOI Thé brand imagery, used for educational purposes only.</p>
+      </div>
+      <div>
+        <h4 style="color:#fff;margin-bottom:14px" data-i18n="foot_nav">Navigation</h4>
+        <ul class="foot-links">
+          <li><a href="#about" data-i18n="nav_about">About</a></li>
+          <li><a href="#menu" data-i18n="nav_menu">Menu</a></li>
+          <li><a href="#signature" data-i18n="nav_sig">Signature</a></li>
+          <li><a href="#find" data-i18n="nav_find">Find Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="color:#fff;margin-bottom:14px" data-i18n="follow">Social Channels</h4>
+        <ul class="foot-links">
+          <li><a href="#" aria-label="Facebook placeholder">Facebook (Placeholder)</a></li>
+          <li><a href="#" aria-label="Instagram placeholder">Instagram (Placeholder)</a></li>
+          <li><a href="#" aria-label="TikTok placeholder">TikTok (Placeholder)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span data-i18n="copy">© 2026 KOI Thé Cambodia Student Branding Project. Educational Use Only.</span>
+      <a class="top-btn" href="#home" data-i18n="top_btn">↑ Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Drink customizer -->
+<dialog id="drinkModal" aria-labelledby="modalTitle">
+  <div class="modal-photo"><img id="modalImg" src="" alt=""></div>
+  <div class="modal-body">
+    <div class="modal-head">
+      <h3 id="modalTitle" style="font-size:1.4rem">Drink Name</h3>
+      <button class="close-btn" id="closeModal" aria-label="Close">✕</button>
+    </div>
+    <p id="modalDesc" style="margin-bottom:8px"></p>
+    <p class="price" id="modalPrice" style="font-size:1.25rem"></p>
+    <div class="opt-group">
+      <span class="opt-title" data-i18n="m_sugar">Sugar Level</span>
+      <div class="opt-pills" id="sugarOpts">
+        <button type="button" class="active">70%</button><button type="button">100%</button><button type="button">50%</button><button type="button">25%</button><button type="button">0%</button>
+      </div>
+    </div>
+    <div class="opt-group">
+      <span class="opt-title" data-i18n="m_ice">Ice Level</span>
+      <div class="opt-pills" id="iceOpts">
+        <button type="button" class="active" data-i18n="ice_reg">Regular Ice</button>
+        <button type="button" data-i18n="ice_less">Less Ice</button>
+        <button type="button" data-i18n="ice_no">No Ice</button>
+      </div>
+    </div>
+    <button class="btn" style="width:100%;margin-top:10px" id="saveCustom" data-i18n="m_btn">Save Preference (Demo)</button>
+    <p id="modalSaved" class="ok-msg" style="margin-top:10px;text-align:center"></p>
+  </div>
+</dialog>
+
+<!-- Photo lightbox -->
+<dialog id="lightbox" aria-label="Photo viewer">
+  <img id="lbImg" src="" alt="">
+  <div class="lb-bar"><strong id="lbCap" style="color:var(--gold)"></strong><button class="close-btn" id="lbClose" aria-label="Close">✕</button></div>
+</dialog>
+
+<script>
+/* ---------- Your photos (files inside the images folder) ---------- */
+const P={
+  goldBubble:"images/gold%20bubble.jpg",
+  goldMilk:"images/gold%20milk%20tea.jpg",
+  jumbo:"images/jumbo%20milk%20tea.jpg",
+  chocolate:"images/chocolate.jpg",
+  milkCho:"images/milk%20ft%20cho.jpg",
+  passion:"images/passion.jpg",
+  iceCream:"images/ice%20cream.jpg",
+  tea:"images/tea.jpg"
+};
+
+/* ---------- Translations ---------- */
+const T={
+en:{
+title:"KOI Thé Cambodia | Golden Bubble Tea & Milk Tea in Phnom Penh (Student Project)",
+desc:"Student-created brand website for KOI Thé: premium bubble tea, milk tea and golden bubbles for Cambodia. Explore the menu, signature drinks and FAQ.",
+e_name:"Please enter your name (at least 2 characters).",e_email:"Please enter a valid email address.",e_msg:"Please write a message of at least 10 characters.",
+e_ok:"Thank you! Your inquiry has been previewed (demo mode).",
+n_ok:"Subscribed! Welcome to the Golden Sip demo list.",
+m_saved:"Preference saved! Ready to order in-store.",
+hint:"Customize sugar & ice →",
+cat:{gold:"Golden Bubble",milk:"Milk Tea",treat:"Chocolate & Treats",fruit:"Fruit & Tea"},
+drinks:[
+  ["Golden Bubble Milk Tea","Creamy milk tea topped with freshly spooned golden bubbles."],
+  ["Golden Milk Tea","Smooth milk tea with a warm golden colour."],
+  ["Jumbo Milk Tea","A bigger cup for true milk tea lovers."],
+  ["Chocolate Milk Tea","Rich chocolate blended into creamy milk tea."],
+  ["Milk & Chocolate","Silky milk with a balanced chocolate sweetness."],
+  ["Passion Fruit Tea","Fresh, cold tea with a sweet and tangy passion fruit taste."],
+  ["Ice Cream Milk Tea","A chilled drink finished with smooth ice cream."],
+  ["Classic Fresh Tea","Simply brewed fresh tea, light and refreshing."]
+]
+},
+km:{
+title:"KOI Thé កម្ពុជា | តែបូបាមាស និងតែទឹកដោះគោ នៅភ្នំពេញ (គម្រោងនិស្សិត)",
+desc:"គេហទំព័រម៉ាកដែលនិស្សិតបង្កើតសម្រាប់ KOI Thé៖ តែបូបា តែទឹកដោះគោ និងគ្រាប់បូបាមាស សម្រាប់កម្ពុជា។",
+nav_about:"អំពីយើង",nav_menu:"ម៉ឺនុយ",nav_sig:"ភេសជ្ជៈពិសេស",nav_why:"ហេតុអ្វីជ្រើស KOI Thé",nav_exp:"បទពិសោធន៍",nav_gal:"វិចិត្រសាល",nav_find:"ស្វែងរកយើង",nav_faq:"សំណួរញឹកញាប់",nav_contact:"ទំនាក់ទំនង",
+hero_badge:"✦ គម្រោងបង្ហាញម៉ាកនៅភ្នំពេញ",
+h1:"សុភមង្គលតូចមួយក្នុងគ្រប់<span>តំណក់មាស</span>",
+hero_p:"KOI Thé នាំមកនូវតែឆុងស្រស់ តែទឹកដោះគោក្រែម និងគ្រាប់បូបាមាសដ៏ឆ្ងាញ់មកកម្ពុជា។ ស្វែងយល់ពីម៉ឺនុយ និងរឿងរ៉ាវម៉ាករបស់យើង។",
+btn_menu:"មើលម៉ឺនុយ",btn_story:"ស្វែងយល់ពីរឿងរ៉ាវ",
+st1_n:"ស្រស់",st1:"ភេសជ្ជៈតែឆុងស្រស់ៗ",st2:"គ្រាប់បូបាមាសពិសេស",st3:"កម្រិតស្ករ និងទឹកកកតាមចំណូលចិត្ត",
+hero_note:"គម្រោងម៉ាករបស់និស្សិតសម្រាប់កិច្ចការសាកលវិទ្យាល័យ Branding & SEO/GEO។ នេះមិនមែនជាគេហទំព័រផ្លូវការរបស់ KOI Thé ទេ។",
+hero_card_h:"តែទឹកដោះគោបូបាមាស",hero_card_p:"ឆុងស្រស់ · គ្រាប់បូបាមាសទន់ស្វិត",hero_card_tag:"ពិសេស",
+about_eye:"រឿងរ៉ាវម៉ាក",about_h:"បង្កើតឡើងដោយវប្បធម៌តែ និងភាពកក់ក្តៅ",
+about_p:"KOI Thé ជាម៉ាកតែបូបាពេញនិយមនៅទូទាំងអាស៊ី។ ក្នុងគម្រោងនេះ យើងបង្ហាញ KOI Thé សម្រាប់យុវវ័យទាន់សម័យនៅកម្ពុជា។",
+story_h:"ពីស្លឹកតែ ដល់គ្រាប់បូបាមាស",
+story_p1:"គ្រប់កែវចាប់ផ្តើមពីតែឆុងស្រស់ ដោយយកចិត្តទុកដាក់ ដើម្បីបានក្លិនក្រអូប រលោង មិនល្វីង។",
+story_p2:"ផ្សំជាមួយគ្រាប់បូបាមាស ភេសជ្ជៈនីមួយៗមានតុល្យភាពនៃវាយនភាព ភាពផ្អែម និងស្ទីលកាហ្វេទំនើប។",
+pil1_h:"មរតកតែ",pil1_p:"ការឆុងតែបែបប្រពៃណី រួមបញ្ចូលជាមួយហាងកាហ្វេទំនើប។",
+pil2_h:"ស្តង់ដារមាស",pil2_p:"គ្រាប់បូបាពណ៌មាស ទន់ ស្វិតល្មម។",
+pil3_h:"ធ្វើតាមការកុម្ម៉ង់",pil3_p:"ជ្រើសរើសកម្រិតទឹកកក និងស្ករតាមចិត្ត។",
+pil4_h:"របៀបរស់នៅយុវវ័យ",pil4_p:"កន្លែងជួបជុំដ៏កក់ក្តៅនៅភ្នំពេញ។",
+mission_h:"បេសកកម្ម",mission_p:"ផ្តល់ភេសជ្ជៈតែឆុងស្រស់ ដែលមានគុណភាពខ្ពស់ និងងាយស្រួលរីករាយជារៀងរាល់ថ្ងៃ។",
+vision_h:"ចក្ខុវិស័យ",vision_p:"ក្លាយជាជម្រើសតែបូបាដែលយុវវ័យនៅកម្ពុជាស្រលាញ់ និងទុកចិត្តបំផុត។",
+values_h:"តម្លៃ",values_p:"គ្រឿងផ្សំមានគុណភាព បដិសណ្ឋារកិច្ចល្អ ការរចនាទាន់សម័យ និងរសជាតិស្ថិតស្ថេរ។",
+about_note:"បេសកកម្ម ចក្ខុវិស័យ និងរឿងរ៉ាវម៉ាក ត្រូវបានសរសេរដោយនិស្សិតសម្រាប់កិច្ចការសិក្សានេះ។",
+menu_eye:"ម៉ឺនុយអន្តរកម្ម",menu_h:"ស្វែងយល់ពីភេសជ្ជៈរបស់យើង",
+menu_p:"ជ្រើសរើសប្រភេទ ឬចុចលើកាតភេសជ្ជៈណាមួយ ដើម្បីកំណត់កម្រិតស្ករ និងទឹកកក។ តម្លៃជាដុល្លារគ្រាន់តែជាឧទាហរណ៍ប៉ុណ្ណោះ។",
+f_all:"ទាំងអស់",f_gold:"បូបាមាស",f_milk:"តែទឹកដោះគោ",f_treat:"សូកូឡា និងបង្អែម",f_fruit:"តែផ្លែឈើ និងតែ",
+hint:"កំណត់ស្ករ និងទឹកកក →",
+cat:{gold:"បូបាមាស",milk:"តែទឹកដោះគោ",treat:"សូកូឡា និងបង្អែម",fruit:"តែផ្លែឈើ និងតែ"},
+drinks:[
+  ["តែទឹកដោះគោបូបាមាស","តែទឹកដោះគោក្រែម ជាមួយគ្រាប់បូបាមាសស្រស់ៗ។"],
+  ["តែទឹកដោះគោមាស","តែទឹកដោះគោរលោង ពណ៌មាសកក់ក្តៅ។"],
+  ["តែទឹកដោះគោកែវធំ","កែវធំ សម្រាប់អ្នកស្រលាញ់តែទឹកដោះគោ។"],
+  ["តែទឹកដោះគោសូកូឡា","សូកូឡាក្រអូប លាយជាមួយតែទឹកដោះគោក្រែម។"],
+  ["ទឹកដោះគោ និងសូកូឡា","ទឹកដោះគោរលោង ជាមួយរសជាតិសូកូឡាផ្អែមល្មម។"],
+  ["តែផ្លែផាសិន","តែត្រជាក់ស្រស់ រសជាតិផ្លែផាសិនជូរផ្អែម។"],
+  ["តែទឹកដោះគោការ៉េម","ភេសជ្ជៈត្រជាក់ មានការ៉េមរលោងនៅលើ។"],
+  ["តែស្រស់បុរាណ","តែឆុងស្រស់ សាមញ្ញ ស្រាល និងស្រស់ស្រាយ។"]
+],
+sig_eye:"ជម្រើសពិសេស",sig_h:"អ្វីដែលកំណត់បទពិសោធន៍ KOI Thé",sig_p:"ភេសជ្ជៈល្បីទាំងបី៖ បូបាមាស ផ្លែផាសិនស្រស់ និងសូកូឡាក្រអូប។",
+tag1:"ពេញនិយមបំផុត",tag2:"ស្រស់ និងផ្លែឈើ",tag3:"ក្រែម និងសម្បូរបែប",
+s1_h:"តែទឹកដោះគោបូបាមាស",s1_p:"តែទឹកដោះគោក្រែម ផ្សំជាមួយគ្រាប់បូបាមាសទន់ស្វិត ធ្វើស្រស់ៗតាមការកុម្ម៉ង់។",s1_rec:"ណែនាំ៖ ស្ករ 70% · ទឹកកកតិច",
+s2_h:"តែផ្លែផាសិន",s2_p:"តែត្រជាក់ស្រស់ស្រាយ រសជាតិផ្លែផាសិនជូរផ្អែម។",s2_rec:"ណែនាំ៖ ស្ករ 50% · ទឹកកកធម្មតា",
+s3_h:"តែទឹកដោះគោសូកូឡា",s3_p:"រសជាតិសូកូឡាខ្លាំង លាយចូលក្នុងតែទឹកដោះគោរលោង។",s3_rec:"ណែនាំ៖ ស្ករ 50% · ទឹកកកតិច",
+sig_disclaimer:"*តម្លៃឧទាហរណ៍សម្រាប់គម្រោងនិស្សិត។",
+why_eye:"ចំណុចខ្លាំង",why_h:"ហេតុអ្វីជ្រើសរើស KOI Thé?",why_p:"សសរស្តម្ភទាំងបួនដែលធ្វើឲ្យ KOI Thé លេចធ្លោ។",
+w1_h:"អត្តសញ្ញាណពិសេស",w1_p:"ការរចនាពណ៌មាស ខ្មៅ និងក្រែម ដែលមើលទៅប្រណីត និងរួសរាយ។",
+w2_h:"ផ្តោតលើគុណភាពតែ",w2_p:"តែឆុងស្រស់ និងគ្រឿងលាយរៀបចំយ៉ាងយកចិត្តទុកដាក់ ដើម្បីរសជាតិស្ថិតស្ថេរគ្រប់កែវ។",
+w3_h:"គ្រាប់បូបាមាសពិសេស",w3_p:"គ្រាប់បូបាមាសដ៏ល្បី មើលទៅកក់ក្តៅ និងទន់ស្វិតល្មម។",
+w4_h:"ស័ក្តិសមសម្រាប់យុវវ័យ",w4_p:"រចនាឡើងសម្រាប់និស្សិត និងមិត្តភក្តិដែលចូលចិត្តរសជាតិ និងរូបភាពស្អាត។",
+exp_eye:"បទពិសោធន៍ម៉ាក",exp_h:"ដំណើរអតិថិជន ៥ ដំណាក់កាល",exp_p:"របៀបដែលយុវវ័យនៅកម្ពុជាស្គាល់ សាកល្បង និងគាំទ្រ KOI Thé។",
+e1_h:"ការដឹងឮ",e1_p:"អតិថិជនស្គាល់ KOI Thé តាមរយៈ TikTok, Instagram និងការស្វែងរក។",
+e2_h:"ចាប់អារម្មណ៍",e2_p:"ពួកគេមើលភេសជ្ជៈបូបាមាស និងជ្រើសរើសកម្រិតផ្អែម។",
+e3_h:"ការទិញ",e3_p:"ពួកគេទៅហាងនៅភ្នំពេញ ឬកុម្ម៉ង់តាមកម្មវិធីដឹកជញ្ជូន។",
+e4_h:"បទពិសោធន៍",e4_p:"ពួកគេរីករាយនឹងការរចនាកែវ សេវាកម្មកក់ក្តៅ និងរសជាតិតែ។",
+e5_h:"ភក្តីភាព",e5_p:"ពួកគេចែករំលែករូបថត ត្រឡប់មកទិញម្តងទៀត និងណែនាំមិត្តភក្តិ។",
+gal_eye:"វិចិត្រសាលរូបភាព",gal_h:"វិចិត្រសាលម៉ាក",gal_p:"រូបភាពបង្ហាញពីភេសជ្ជៈ បង្អែម និងពេលវេលាប្រចាំថ្ងៃរបស់ KOI Thé។ ចុចលើរូបភាពដើម្បីមើលធំ។",
+g1:"បរិយាកាសហាង",g1_s:"បទពិសោធន៍ក្នុង KOI Thé",
+g2:"ស្ទីល KOI",g2_s:"ស្ទីលជួបវប្បធម៌តែ",
+g3:"តែទឹកដោះគោមាស",g3_s:"ពណ៌មាសកក់ក្តៅ",
+g4:"បង្អែមផ្អែមល្ហែម",g4_s:"ការ៉េម និងសូកូឡា",
+g5:"តែស្រស់",g5_s:"ស្រាល និងស្រស់ស្រាយ",
+find_eye:"ទីផ្សារភ្នំពេញ",find_h:"ស្វែងរក KOI Thé នៅជិតអ្នក",
+find_p:"ដោយសារនេះជាគម្រោងសិក្សា យើងមិនបង្ហាញអាសយដ្ឋានដែលមិនទាន់ផ្ទៀងផ្ទាត់ទេ។ សូមប្រើ Google Maps ឬទំព័រផ្លូវការរបស់ KOI Thé កម្ពុជា ដើម្បីរកសាខា និងម៉ោងបើក។",
+find_btn:"ស្វែងរកហាងនៅជិតអ្នក ↗",map_title:"ភ្នំពេញ ប្រទេសកម្ពុជា",map_sub:"ចុចប៊ូតុងដើម្បីបើកការស្វែងរកលើ Google Maps",
+faq_eye:"សំណួរ និងចម្លើយ",faq_h:"សំណួរដែលសួរញឹកញាប់",
+q1:"KOI Thé ជាអ្វី?",a1:"KOI Thé ជាម៉ាកតែបូបា ដែលល្បីខាងតែឆុងស្រស់ តែទឹកដោះគោ និងគ្រាប់បូបាមាស។ គេហទំព័រនេះជាគម្រោងនិស្សិត។",
+q2:"គ្រាប់បូបាមាសជាអ្វី?",a2:"គ្រាប់តាពីយ៉ូកាទន់ស្វិត មានពណ៌មាសកក់ក្តៅ និងរសជាតិផ្អែម ដាក់ក្នុងភេសជ្ជៈតែ។",
+q3:"តើខ្ញុំអាចកំណត់កម្រិតស្ករ និងទឹកកកបានទេ?",a3:"បាទ/ចាស! អតិថិជនអាចជ្រើសរើសកម្រិតស្ករ (0%, 25%, 50%, 70%, 100%) និងកម្រិតទឹកកកតាមចំណូលចិត្ត។",
+q4:"តើភេសជ្ជៈពេញនិយមមានអ្វីខ្លះ?",a4:"ជម្រើសពិសេសក្នុងគម្រោងនេះគឺ តែទឹកដោះគោបូបាមាស តែផ្លែផាសិន និងតែទឹកដោះគោសូកូឡា។",
+q5:"តើខ្ញុំអាចរក KOI Thé នៅភ្នំពេញបាននៅឯណា?",a5:"សូមប្រើបណ្តាញផ្លូវការរបស់ KOI Thé កម្ពុជា និង Google Maps ដើម្បីពិនិត្យទីតាំងពិតប្រាកដ។",
+c_eye:"ទំនាក់ទំនង",c_h:"ទាក់ទង និងទទួលព័ត៌មាន",c_p:"ទម្រង់បង្ហាញសម្រាប់កិច្ចការសាកលវិទ្យាល័យ។ គ្មានទិន្នន័យណាមួយត្រូវបានរក្សាទុកទេ។",
+c_name:"ឈ្មោះរបស់អ្នក",c_email:"អាសយដ្ឋានអ៊ីមែល",c_msg:"សារ",c_send:"ផ្ញើសារ",
+news_tag:"ក្លឹប KOI",news_h:"ចុះឈ្មោះទទួលព័ត៌មានថ្មីៗ",news_p:"ទទួលបានព័ត៌មានអំពីភេសជ្ជៈតាមរដូវកាល និងគម្រោងនិស្សិត។",news_btn:"ចុះឈ្មោះ",
+e_name:"សូមបញ្ចូលឈ្មោះរបស់អ្នក (យ៉ាងតិច ២ តួអក្សរ)។",e_email:"សូមបញ្ចូលអាសយដ្ឋានអ៊ីមែលឲ្យត្រឹមត្រូវ។",e_msg:"សូមសរសេរសារយ៉ាងតិច ១០ តួអក្សរ។",
+e_ok:"សូមអរគុណ! សាររបស់អ្នកត្រូវបានបង្ហាញរួចរាល់ (សម្រាប់បង្ហាញប៉ុណ្ណោះ)។",
+n_ok:"បានចុះឈ្មោះជោគជ័យ! សូមស្វាគមន៍មកកាន់បញ្ជី Golden Sip។",
+foot:"KOI Thé (គម្រោងនិស្សិត)៖ បង្កើតសម្រាប់កិច្ចការសាកលវិទ្យាល័យ Branding & Digital Business។ KOI Thé ជាម៉ាករបស់ម្ចាស់កម្មសិទ្ធិ ហើយនេះមិនមែនជាគេហទំព័រផ្លូវការទេ។",
+credit:"រូបថត៖ រូបភាពម៉ាក KOI Thé ប្រើសម្រាប់ការសិក្សាតែប៉ុណ្ណោះ។",
+foot_nav:"តំណភ្ជាប់",follow:"បណ្តាញសង្គម",
+copy:"© 2026 គម្រោងនិស្សិត KOI Thé កម្ពុជា។ សម្រាប់ការសិក្សាតែប៉ុណ្ណោះ។",top_btn:"↑ ទៅខាងលើ",
+m_sugar:"កម្រិតស្ករ",m_ice:"កម្រិតទឹកកក",ice_reg:"ទឹកកកធម្មតា",ice_less:"ទឹកកកតិច",ice_no:"អត់ទឹកកក",
+m_btn:"រក្សាទុកចំណូលចិត្ត (សាកល្បង)",m_saved:"បានរក្សាទុក! រួចរាល់សម្រាប់ការកុម្ម៉ង់។"
+}};
+
+/* ---------- State ---------- */
+const root=document.documentElement;
+let lang='en';
+try{lang=localStorage.getItem('koi-lang')||'en'}catch(e){}
+if(!T[lang])lang='en';
+document.querySelectorAll('[data-i18n]').forEach(el=>{T.en[el.dataset.i18n]=el.innerHTML.trim()});
+const metaDesc=document.querySelector('meta[name="description"]');
+const ogTitle=document.querySelector('meta[property="og:title"]');
+
+/* ---------- Photo fallback (gold block if a file is missing) ---------- */
+function imgFix(img){img.style.visibility='hidden';img.parentElement.classList.add('noimg')}
+document.addEventListener('error',e=>{if(e.target.tagName==='IMG')imgFix(e.target)},true);
+window.addEventListener('load',()=>document.querySelectorAll('img').forEach(i=>{if(i.complete&&i.naturalWidth===0&&i.getAttribute('src'))imgFix(i)}));
+
+/* ---------- Menu: [category, drink index, price, photo] ---------- */
+const D=[
+  ["gold",0,"$3.20",P.goldBubble],
+  ["gold",1,"$3.30",P.goldMilk],
+  ["milk",2,"$3.60",P.jumbo],
+  ["treat",3,"$3.40",P.chocolate],
+  ["treat",4,"$3.50",P.milkCho],
+  ["fruit",5,"$2.90",P.passion],
+  ["treat",6,"$3.60",P.iceCream],
+  ["fruit",7,"$2.50",P.tea]
+];
+const box=document.getElementById('drinks');
+let filter='all';
+function show(){
+  box.innerHTML=D.filter(d=>filter==='all'||d[0]===filter).map(d=>{
+    const t=T[lang].drinks[d[1]],cat=T[lang].cat[d[0]];
+    return `<article class="card drink" tabindex="0" role="button" data-idx="${d[1]}" data-price="${d[2]}" data-img="${d[3]}">
+      <div class="drink-photo"><img src="${d[3]}" alt="${t[0]}" loading="lazy"><span class="drink-cat-badge">${cat}</span></div>
+      <div class="drink-meta">
+        <div><div class="drink-top"><h3>${t[0]}</h3><span class="price">${d[2]}</span></div><p>${t[1]}</p></div>
+        <span class="customize-hint">${T[lang].hint}</span>
+      </div></article>`}).join('');
+}
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+  filter=b.dataset.f;
+  document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  show();
+});
+
+/* ---------- Drink modal ---------- */
+const modal=document.getElementById('drinkModal');
+function openDrink(card){
+  const t=T[lang].drinks[card.dataset.idx];
+  const mi=document.getElementById('modalImg');
+  mi.parentElement.classList.remove('noimg');mi.style.visibility='visible';
+  mi.src=card.dataset.img;mi.alt=t[0];
+  document.getElementById('modalTitle').textContent=t[0];
+  document.getElementById('modalDesc').textContent=t[1];
+  document.getElementById('modalPrice').textContent=card.dataset.price+' (Illustrative)';
+  document.getElementById('modalSaved').textContent='';
+  modal.showModal();
+}
+box.onclick=e=>{const c=e.target.closest('.drink');if(c)openDrink(c)};
+box.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){const c=e.target.closest('.drink');if(c){e.preventDefault();openDrink(c)}}};
+document.getElementById('closeModal').onclick=()=>modal.close();
+modal.onclick=e=>{if(e.target===modal)modal.close()};
+['sugarOpts','iceOpts'].forEach(id=>{
+  document.getElementById(id).onclick=e=>{
+    if(e.target.tagName==='BUTTON'){
+      e.currentTarget.querySelectorAll('button').forEach(b=>b.classList.remove('active'));
+      e.target.classList.add('active');
+      document.getElementById('modalSaved').textContent='';
+    }
+  };
+});
+document.getElementById('saveCustom').onclick=()=>{document.getElementById('modalSaved').textContent=T[lang].m_saved};
+
+/* ---------- Gallery lightbox ---------- */
+const lb=document.getElementById('lightbox');
+function openPhoto(tile){
+  const im=tile.querySelector('img');
+  document.getElementById('lbImg').src=im.getAttribute('src');
+  document.getElementById('lbImg').alt=im.alt;
+  document.getElementById('lbCap').textContent=tile.querySelector('strong').textContent;
+  lb.showModal();
+}
+document.querySelectorAll('.tile').forEach(t=>{
+  t.onclick=()=>openPhoto(t);
+  t.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openPhoto(t)}};
+});
+document.getElementById('lbClose').onclick=()=>lb.close();
+lb.onclick=e=>{if(e.target===lb)lb.close()};
+
+/* ---------- Language ---------- */
+const lbtn=document.getElementById('lang');
+function applyLang(){
+  root.lang=lang;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{const v=T[lang][el.dataset.i18n];if(v!==undefined)el.innerHTML=v});
+  document.title=T[lang].title;
+  metaDesc.content=T[lang].desc;
+  ogTitle.content=lang==='km'?"KOI Thé កម្ពុជា | តែបូបាមាស":"KOI Thé Cambodia | Golden Bubble Tea";
+  lbtn.textContent=lang==='en'?'ខ្មែរ':'EN';
+  lbtn.setAttribute('aria-label',lang==='en'?'Switch language to Khmer':'Switch language to English');
+  show();
+  document.getElementById('ok').textContent='';
+  document.getElementById('nok').textContent='';
+  ['en','ee','em','ene'].forEach(i=>document.getElementById(i).textContent='');
+}
+lbtn.onclick=()=>{lang=lang==='en'?'km':'en';try{localStorage.setItem('koi-lang',lang)}catch(e){}applyLang()};
+applyLang();
+
+/* ---------- Theme ---------- */
+const tb=document.getElementById('theme');
+function paint(){const d=root.dataset.theme==='dark';tb.textContent=d?'☀':'☾';tb.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode')}
+paint();
+tb.onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('koi-theme',root.dataset.theme)}catch(e){}paint()};
+
+/* ---------- Mobile nav ---------- */
+const bg=document.getElementById('burger'),ul=document.getElementById('links');
+bg.onclick=()=>{const o=ul.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+ul.onclick=e=>{if(e.target.tagName==='A'){ul.classList.remove('open');bg.setAttribute('aria-expanded',false)}};
+
+/* ---------- Forms ---------- */
+function v(i){return document.getElementById(i).value.trim()}
+function set(i,t){document.getElementById(i).textContent=t}
+document.getElementById('form').onsubmit=e=>{
+  e.preventDefault();
+  const n=v('n'),em=v('e'),m=v('m'),t=T[lang];
+  const a=n.length<2?t.e_name:"",b=!/^\S+@\S+\.\S+$/.test(em)?t.e_email:"",c=m.length<10?t.e_msg:"";
+  set('en',a);set('ee',b);set('em',c);set('ok',(a||b||c)?"":t.e_ok);
+  if(!(a||b||c))e.target.reset();
+};
+document.getElementById('newsForm').onsubmit=e=>{
+  e.preventDefault();
+  const em=v('ne'),t=T[lang];
+  const err=!/^\S+@\S+\.\S+$/.test(em)?t.e_email:"";
+  set('ene',err);set('nok',err?"":t.n_ok);
+  if(!err)e.target.reset();
+};
+</script>
+</body>
+</html>
