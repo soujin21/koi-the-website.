@@ -680,7 +680,6 @@ nav::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:10px;
         <button type="button" data-i18n="ice_no">No Ice</button>
       </div>
     </div>
-    <button class="btn" style="width:100%;margin-top:10px" id="saveCustom" data-i18n="m_btn">Save Preference (Demo)</button>
     <p id="modalSaved" class="ok-msg" style="margin-top:10px;text-align:center"></p>
   </div>
 </dialog>
@@ -817,7 +816,7 @@ credit:"រូបថត៖ រូបភាពម៉ាក KOI Thé ប្រើ�
 foot_nav:"តំណភ្ជាប់",follow:"បណ្តាញសង្គម",
 copy:"© 2026 គម្រោងនិស្សិត KOI Thé កម្ពុជា · ការបោះពុម្ពបុណ្យណូអែល។ សម្រាប់ការសិក្សាតែប៉ុណ្ណោះ។",top_btn:"↑ ទៅខាងលើ",
 m_sugar:"កម្រិតស្ករ",m_ice:"កម្រិតទឹកកក",ice_reg:"ទឹកកកធម្មតា",ice_less:"ទឹកកកតិច",ice_no:"អត់ទឹកកក",
-m_btn:"រក្សាទុកចំណូលចិត្ត (សាកល្បង)",m_saved:"បានរក្សាទុក! រួចរាល់សម្រាប់ការកុម្ម៉ង់។",
+m_saved:"បានរក្សាទុក! រួចរាល់សម្រាប់ការកុម្ម៉ង់។",
 nav_xmas:"🎄 ណូអែល",btn_xmas:"មើលភេសជ្ជៈពិសេសណូអែល",x_eye:"ការបោះពុម្ពបុណ្យណូអែល",x_h:"ភេសជ្ជៈពិសេសបុណ្យណូអែល",
 x_p:"គំនិតភេសជ្ជៈរដូវបុណ្យចំនួនបី ដែលបង្កើតឡើងសម្រាប់គម្រោងនិស្សិតនេះ។ ទាំងនេះមិនមែនជាផលិតផលផ្លូវការរបស់ KOI Thé ទេ។",
 x_note:"*ភេសជ្ជៈគំនិត និងតម្លៃឧទាហរណ៍ សម្រាប់គម្រោងនិស្សិតប៉ុណ្ណោះ។",f_xmas:"🎄 ពិសេសណូអែល",
@@ -899,7 +898,6 @@ modal.onclick=e=>{if(e.target===modal)modal.close()};
     }
   };
 });
-document.getElementById('saveCustom').onclick=()=>{document.getElementById('modalSaved').textContent=T[lang].m_saved};
 
 /* ---------- Gallery lightbox ---------- */
 const lb=document.getElementById('lightbox');
