@@ -4,11 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>KOI Thé Cambodia | Golden Bubble Tea &amp; Milk Tea in Phnom Penh (Student Project)</title>
-<meta name="description" content="Student-created brand website for KOI Thé: premium bubble tea, milk tea and golden bubbles for Cambodia. Explore the menu, signature drinks and FAQ.">
+<title>KOI Thé Cambodia | Christmas Edition: Golden Bubble Tea in Phnom Penh (Student Project)</title>
+<meta name="description" content="Student-created brand website for KOI Thé, Christmas Edition: bubble tea, milk tea, golden bubbles and festive drink ideas for Cambodia. Explore the menu and FAQ.">
 <link rel="canonical" href="https://www.example.com/">
+<link rel="stylesheet" href="D:\CADT\YEAR3\TERM1\Digital Marketing\project\shop.css">
 <meta property="og:type" content="website">
-<meta property="og:title" content="KOI Thé Cambodia | Golden Bubble Tea">
+<meta property="og:title" content="KOI Thé Cambodia | Christmas Edition">
 <meta property="og:description" content="Premium bubble tea, milk tea and golden bubbles. A university Branding &amp; SEO/GEO project.">
 <meta property="og:url" content="https://www.example.com/">
 <meta property="og:image" content="https://www.example.com/images/gold%20bubble.jpg">
@@ -34,7 +35,7 @@ document.documentElement.dataset.theme=t})();
 <style>
 :root{
   --gold:#E3A817;--gold-light:#F6CA4E;--gold-dark:#B8820A;
-  --r:22px;
+  --r:22px;--red:#C8102E;--green:#2E9E57;
   --bg:#FBF5E8;--alt:#FFFFFF;--surface:#FFFFFF;--text:#36302A;--head:#141210;
   --border:#EADFC8;--price:#B8820A;--deep:#12100E;--deep-card:#1C1916;
   --pill-bg:#141210;--pill-fg:#E3A817;--input-border:#D9CDB0;
@@ -81,14 +82,14 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--gold-light),var(--gold-dark));color:#141210;display:grid;place-items:center;font-weight:800;font-size:1.1rem}
 .logo span{color:var(--gold)}
 .logo .logo-mark{color:#141210}
-nav ul{display:flex;gap:22px;list-style:none;padding:0}
-nav ul a{color:#EAE3D5;text-decoration:none;font-size:.9rem;font-weight:500;transition:color .2s;padding:4px 0}
+nav ul{display:flex;gap:16px;list-style:none;padding:0}
+nav ul a{color:#EAE3D5;text-decoration:none;font-size:.86rem;font-weight:500;transition:color .2s;padding:4px 0}
 nav ul a:hover{color:var(--gold)}
 .actions{display:flex;align-items:center;gap:10px}
-#theme,#burger,#lang{background:rgba(255,255,255,.05);border:1.5px solid rgba(227,168,23,.45);color:var(--gold);cursor:pointer;border-radius:99px;height:40px;line-height:1;font:inherit;transition:all .2s}
-#theme{width:40px;font-size:1.15rem}
+#theme,#burger,#lang,#snowBtn{background:rgba(255,255,255,.05);border:1.5px solid rgba(227,168,23,.45);color:var(--gold);cursor:pointer;border-radius:99px;height:40px;line-height:1;font:inherit;transition:all .2s}
+#theme,#snowBtn{width:40px;font-size:1.15rem}
 #lang{padding:0 15px;font-weight:700;font-size:.88rem}
-#theme:hover,#lang:hover,#burger:hover{background:var(--gold);color:#141210;border-color:var(--gold)}
+#theme:hover,#lang:hover,#burger:hover,#snowBtn:hover{background:var(--gold);color:#141210;border-color:var(--gold)}
 #burger{display:none;width:40px;font-size:1.45rem}
 
 /* Buttons */
@@ -251,8 +252,31 @@ footer{background:#0B0908;color:#B5ADA0;padding:64px 0 36px;font-size:.92rem;bor
 .top-btn{padding:8px 16px;border-radius:99px;border:1px solid #383129;color:var(--gold);text-decoration:none;font-weight:700}
 .top-btn:hover{background:var(--gold);color:#141210}
 
+/* ===== Christmas Edition ===== */
+nav::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:10px;pointer-events:none;background:radial-gradient(circle at 10px 0,#E3A817 3.5px,transparent 4.5px) 0 0 / 60px 10px,radial-gradient(circle at 30px 0,#C8102E 3.5px,transparent 4.5px) 0 0 / 60px 10px,radial-gradient(circle at 50px 0,#2E9E57 3.5px,transparent 4.5px) 0 0 / 60px 10px;animation:twinkle 2.4s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.5}to{opacity:1}}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:35}
+#snowBtn[aria-pressed=false]{opacity:.5}
+.hero-badge.xmas{background:rgba(200,16,46,.22);border-color:rgba(255,120,140,.55);color:#FFE0E5}
+.count{margin-top:18px;font-weight:700;color:var(--gold-light);font-size:.98rem}
+#christmas{background:radial-gradient(circle at 12% 0%,rgba(200,16,46,.30),transparent 46%),radial-gradient(circle at 92% 100%,rgba(46,158,87,.30),transparent 50%),#0E0A0A;border-top:1px solid rgba(227,168,23,.35)}
+.tag.red{background:var(--red);color:#fff}
+.drink-cat-badge.xmas{background:var(--red);color:#fff}
+.gc-box{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:56px;align-items:center;background:rgba(255,255,255,.04);border:1px solid rgba(227,168,23,.3);border-radius:var(--r);padding:34px}
+.gc-box h3{font-size:1.6rem;margin-bottom:10px}
+.gc-form{display:grid;gap:14px;margin-top:18px}
+.xcard{position:relative;overflow:hidden;border-radius:20px;padding:34px 26px 26px;background:linear-gradient(145deg,#C8102E,#6f0a1b);border:2px solid var(--gold);color:#fff;text-align:center;margin-bottom:14px;min-height:190px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.xcard::before{content:"❄  ❅  ❆  ❅  ❄";position:absolute;top:10px;left:0;right:0;opacity:.35;letter-spacing:.35em;font-size:.9rem}
+.xcard h4{font-size:1.7rem;color:var(--gold-light)}
+.xcard small{opacity:.85}
+.gc-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+@media(max-width:1180px){
+  #burger{display:block}
+  nav ul{display:none;position:absolute;top:72px;left:0;right:0;background:#12100E;flex-direction:column;padding:20px 24px;border-bottom:1px solid #2E2923}
+  nav ul.open{display:flex}
+}
 @media(max-width:1024px){
-  .hero .wrap,.story-box,.find-box,.contact-grid,.foot-grid{grid-template-columns:1fr}
+  .hero .wrap,.story-box,.find-box,.contact-grid,.foot-grid,.gc-box{grid-template-columns:1fr}
   #burger{display:block}
   nav ul{display:none;position:absolute;top:72px;left:0;right:0;background:#12100E;flex-direction:column;padding:20px 24px;border-bottom:1px solid #2E2923}
   nav ul.open{display:flex}
@@ -268,11 +292,13 @@ footer{background:#0B0908;color:#B5ADA0;padding:64px 0 36px;font-size:.92rem;bor
 </style>
 </head>
 <body>
+<canvas id="snow" aria-hidden="true"></canvas>
 
 <nav aria-label="Main navigation">
   <div class="wrap">
     <a class="logo" href="#home"><span class="logo-mark">K</span>KOI <span>Thé</span></a>
     <ul id="links">
+      <li><a href="#christmas" data-i18n="nav_xmas">🎄 Christmas</a></li>
       <li><a href="#about" data-i18n="nav_about">About</a></li>
       <li><a href="#menu" data-i18n="nav_menu">Menu</a></li>
       <li><a href="#signature" data-i18n="nav_sig">Signature</a></li>
@@ -284,6 +310,7 @@ footer{background:#0B0908;color:#B5ADA0;padding:64px 0 36px;font-size:.92rem;bor
       <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
     </ul>
     <div class="actions">
+      <button id="snowBtn" aria-label="Toggle snow" aria-pressed="true" title="Snow on/off">❄</button>
       <button id="lang" aria-label="Switch language to Khmer">ខ្មែរ</button>
       <button id="theme" aria-label="Switch to dark mode" title="Switch theme">☾</button>
       <button id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
@@ -294,13 +321,14 @@ footer{background:#0B0908;color:#B5ADA0;padding:64px 0 36px;font-size:.92rem;bor
 <header class="hero" id="home">
   <div class="wrap">
     <div>
-      <div class="hero-badge" data-i18n="hero_badge">✦ Phnom Penh Concept Showcase</div>
-      <h1 data-i18n="h1">A Little Happiness in Every <span>Golden</span> Sip.</h1>
-      <p class="hero-sub" data-i18n="hero_p">KOI Thé brings freshly brewed tea, velvety milk tea, and chewy golden bubbles to Cambodia. Explore our interactive menu and brand story.</p>
+      <div class="hero-badge xmas" data-i18n="hero_badge">🎄 Christmas Edition · Phnom Penh Concept</div>
+      <h1 data-i18n="h1">A <span>Golden</span> Christmas in Every Sip.</h1>
+      <p class="hero-sub" data-i18n="hero_p">Celebrate the season with KOI Thé: freshly brewed tea, creamy milk tea, golden bubbles and festive Christmas drink ideas.</p>
       <div class="hero-cta">
-        <a class="btn" href="#menu" data-i18n="btn_menu">Explore Our Menu</a>
-        <a class="btn outline" href="#about" data-i18n="btn_story">Discover Our Story</a>
+        <a class="btn" href="#christmas" data-i18n="btn_xmas">See Christmas Specials</a>
+        <a class="btn outline" href="#menu" data-i18n="btn_menu">Explore Our Menu</a>
       </div>
+      <p class="count" id="count" role="status"></p>
       <div class="hero-stats">
         <div class="stat"><strong data-i18n="st1_n">Fresh</strong><span data-i18n="st1">Brewed Tea Drinks</span></div>
         <div class="stat"><strong>Golden</strong><span data-i18n="st2">Signature Bubbles</span></div>
@@ -325,6 +353,35 @@ footer{background:#0B0908;color:#B5ADA0;padding:64px 0 36px;font-size:.92rem;bor
 </header>
 
 <main>
+  <!-- CHRISTMAS -->
+  <section id="christmas" class="dark-sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" data-i18n="x_eye">Christmas Edition</span>
+        <h2 data-i18n="x_h">Christmas specials</h2>
+        <p class="lead" data-i18n="x_p">Three festive drink ideas created for this student project. They are concept items, not official KOI Thé products.</p>
+      </div>
+      <div class="grid g3" id="xmasCards"></div>
+      <p class="note" data-i18n="x_note">*Concept drinks and illustrative prices for this student project only.</p>
+
+      <div class="gc-box">
+        <div>
+          <h3 data-i18n="gc_h">Send a Christmas greeting</h3>
+          <p data-i18n="gc_p">Write a short message and create a card to share with friends.</p>
+          <div class="gc-form">
+            <div><label for="gt" data-i18n="gc_to">To</label><input id="gt" maxlength="30"></div>
+            <div><label for="gm" data-i18n="gc_msg">Message</label><textarea id="gm" rows="3" maxlength="120"></textarea></div>
+            <div><button class="btn" id="gcBtn" type="button" data-i18n="gc_btn">Create card</button></div>
+          </div>
+        </div>
+        <div>
+          <div class="xcard" id="xcard" aria-live="polite"></div>
+          <div class="gc-actions"><button class="btn outline" id="gcCopy" type="button" data-i18n="gc_copy">Copy message</button><span id="gcOk" class="ok-msg" role="status"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ABOUT -->
   <section id="about">
     <div class="wrap">
@@ -370,6 +427,7 @@ footer{background:#0B0908;color:#B5ADA0;padding:64px 0 36px;font-size:.92rem;bor
       </div>
       <div class="filters" role="group" aria-label="Filter menu">
         <button aria-pressed="true" data-f="all" data-i18n="f_all">All Drinks</button>
+        <button aria-pressed="false" data-f="xmas" data-i18n="f_xmas">🎄 Christmas Specials</button>
         <button aria-pressed="false" data-f="gold" data-i18n="f_gold">Golden Bubble</button>
         <button aria-pressed="false" data-f="milk" data-i18n="f_milk">Milk Tea</button>
         <button aria-pressed="false" data-f="treat" data-i18n="f_treat">Chocolate &amp; Treats</button>
@@ -592,7 +650,7 @@ footer{background:#0B0908;color:#B5ADA0;padding:64px 0 36px;font-size:.92rem;bor
       </div>
     </div>
     <div class="foot-bottom">
-      <span data-i18n="copy">© 2026 KOI Thé Cambodia Student Branding Project. Educational Use Only.</span>
+      <span data-i18n="copy">© 2026 KOI Thé Cambodia Student Branding Project · Christmas Edition. Educational Use Only.</span>
       <a class="top-btn" href="#home" data-i18n="top_btn">↑ Back to top</a>
     </div>
   </div>
@@ -649,14 +707,17 @@ const P={
 /* ---------- Translations ---------- */
 const T={
 en:{
-title:"KOI Thé Cambodia | Golden Bubble Tea & Milk Tea in Phnom Penh (Student Project)",
-desc:"Student-created brand website for KOI Thé: premium bubble tea, milk tea and golden bubbles for Cambodia. Explore the menu, signature drinks and FAQ.",
+title:"KOI Thé Cambodia | Christmas Edition: Golden Bubble Tea in Phnom Penh (Student Project)",
+desc:"Student-created brand website for KOI Thé, Christmas Edition: bubble tea, milk tea, golden bubbles and festive drink ideas for Cambodia. Explore the menu and FAQ.",
 e_name:"Please enter your name (at least 2 characters).",e_email:"Please enter a valid email address.",e_msg:"Please write a message of at least 10 characters.",
 e_ok:"Thank you! Your inquiry has been previewed (demo mode).",
 n_ok:"Subscribed! Welcome to the Golden Sip demo list.",
 m_saved:"Preference saved! Ready to order in-store.",
 hint:"Customize sugar & ice →",
-cat:{gold:"Golden Bubble",milk:"Milk Tea",treat:"Chocolate & Treats",fruit:"Fruit & Tea"},
+xtag1:"Holiday Favourite",xtag2:"Festive Treat",xtag3:"Sweet & Snowy",xnote:"Limited-time concept",
+cd_n:"🎄 {n} days until Christmas",cd_one:"🎄 1 day until Christmas",cd_today:"🎄 Merry Christmas today!",cd_after:"🎄 Happy Holidays from KOI Thé!",
+gc_title:"Merry Christmas",gc_default:"Wishing you a golden, joyful Christmas!",gc_sign:"— KOI Thé (student concept)",gc_copied:"Copied!",gc_to_ph:"Friend's name",gc_msg_ph:"Write a short Christmas wish...",
+cat:{gold:"Golden Bubble",milk:"Milk Tea",treat:"Chocolate & Treats",fruit:"Fruit & Tea",xmas:"Christmas"},
 drinks:[
   ["Golden Bubble Milk Tea","Creamy milk tea topped with freshly spooned golden bubbles."],
   ["Golden Milk Tea","Smooth milk tea with a warm golden colour."],
@@ -665,16 +726,19 @@ drinks:[
   ["Milk & Chocolate","Silky milk with a balanced chocolate sweetness."],
   ["Passion Fruit Tea","Fresh, cold tea with a sweet and tangy passion fruit taste."],
   ["Ice Cream Milk Tea","A chilled drink finished with smooth ice cream."],
-  ["Classic Fresh Tea","Simply brewed fresh tea, light and refreshing."]
+  ["Classic Fresh Tea","Simply brewed fresh tea, light and refreshing."],
+  ["Snowy Golden Milk Tea","Golden milk tea crowned with a snow-white cream cap and golden bubbles."],
+  ["Choco Santa Latte","Rich chocolate milk tea in a festive style, made for sharing and gifting."],
+  ["Snowy Ice Cream Tea","Chilled milk tea topped with ice cream for a sweet, snowy treat."]
 ]
 },
 km:{
-title:"KOI Thé កម្ពុជា | តែបូបាមាស និងតែទឹកដោះគោ នៅភ្នំពេញ (គម្រោងនិស្សិត)",
-desc:"គេហទំព័រម៉ាកដែលនិស្សិតបង្កើតសម្រាប់ KOI Thé៖ តែបូបា តែទឹកដោះគោ និងគ្រាប់បូបាមាស សម្រាប់កម្ពុជា។",
+title:"KOI Thé កម្ពុជា | បុណ្យណូអែល តែបូបាមាស នៅភ្នំពេញ (គម្រោងនិស្សិត)",
+desc:"គេហទំព័រម៉ាកដែលនិស្សិតបង្កើតសម្រាប់ KOI Thé៖ តែបូបា តែទឹកដោះគោ គ្រាប់បូបាមាស និងភេសជ្ជៈបុណ្យណូអែល សម្រាប់កម្ពុជា។",
 nav_about:"អំពីយើង",nav_menu:"ម៉ឺនុយ",nav_sig:"ភេសជ្ជៈពិសេស",nav_why:"ហេតុអ្វីជ្រើស KOI Thé",nav_exp:"បទពិសោធន៍",nav_gal:"វិចិត្រសាល",nav_find:"ស្វែងរកយើង",nav_faq:"សំណួរញឹកញាប់",nav_contact:"ទំនាក់ទំនង",
-hero_badge:"✦ គម្រោងបង្ហាញម៉ាកនៅភ្នំពេញ",
-h1:"សុភមង្គលតូចមួយក្នុងគ្រប់<span>តំណក់មាស</span>",
-hero_p:"KOI Thé នាំមកនូវតែឆុងស្រស់ តែទឹកដោះគោក្រែម និងគ្រាប់បូបាមាសដ៏ឆ្ងាញ់មកកម្ពុជា។ ស្វែងយល់ពីម៉ឺនុយ និងរឿងរ៉ាវម៉ាករបស់យើង។",
+hero_badge:"🎄 ការបោះពុម្ពបុណ្យណូអែល · គម្រោងនៅភ្នំពេញ",
+h1:"បុណ្យណូអែល<span>មាស</span>ក្នុងគ្រប់តំណក់",
+hero_p:"អបអរសាទរបុណ្យណូអែលជាមួយ KOI Thé៖ តែឆុងស្រស់ តែទឹកដោះគោក្រែម គ្រាប់បូបាមាស និងគំនិតភេសជ្ជៈរដូវបុណ្យ។",
 btn_menu:"មើលម៉ឺនុយ",btn_story:"ស្វែងយល់ពីរឿងរ៉ាវ",
 st1_n:"ស្រស់",st1:"ភេសជ្ជៈតែឆុងស្រស់ៗ",st2:"គ្រាប់បូបាមាសពិសេស",st3:"កម្រិតស្ករ និងទឹកកកតាមចំណូលចិត្ត",
 hero_note:"គម្រោងម៉ាករបស់និស្សិតសម្រាប់កិច្ចការសាកលវិទ្យាល័យ Branding & SEO/GEO។ នេះមិនមែនជាគេហទំព័រផ្លូវការរបស់ KOI Thé ទេ។",
@@ -696,7 +760,7 @@ menu_eye:"ម៉ឺនុយអន្តរកម្ម",menu_h:"ស្វែង
 menu_p:"ជ្រើសរើសប្រភេទ ឬចុចលើកាតភេសជ្ជៈណាមួយ ដើម្បីកំណត់កម្រិតស្ករ និងទឹកកក។ តម្លៃជាដុល្លារគ្រាន់តែជាឧទាហរណ៍ប៉ុណ្ណោះ។",
 f_all:"ទាំងអស់",f_gold:"បូបាមាស",f_milk:"តែទឹកដោះគោ",f_treat:"សូកូឡា និងបង្អែម",f_fruit:"តែផ្លែឈើ និងតែ",
 hint:"កំណត់ស្ករ និងទឹកកក →",
-cat:{gold:"បូបាមាស",milk:"តែទឹកដោះគោ",treat:"សូកូឡា និងបង្អែម",fruit:"តែផ្លែឈើ និងតែ"},
+cat:{gold:"បូបាមាស",milk:"តែទឹកដោះគោ",treat:"សូកូឡា និងបង្អែម",fruit:"តែផ្លែឈើ និងតែ",xmas:"ណូអែល"},
 drinks:[
   ["តែទឹកដោះគោបូបាមាស","តែទឹកដោះគោក្រែម ជាមួយគ្រាប់បូបាមាសស្រស់ៗ។"],
   ["តែទឹកដោះគោមាស","តែទឹកដោះគោរលោង ពណ៌មាសកក់ក្តៅ។"],
@@ -705,7 +769,10 @@ drinks:[
   ["ទឹកដោះគោ និងសូកូឡា","ទឹកដោះគោរលោង ជាមួយរសជាតិសូកូឡាផ្អែមល្មម។"],
   ["តែផ្លែផាសិន","តែត្រជាក់ស្រស់ រសជាតិផ្លែផាសិនជូរផ្អែម។"],
   ["តែទឹកដោះគោការ៉េម","ភេសជ្ជៈត្រជាក់ មានការ៉េមរលោងនៅលើ។"],
-  ["តែស្រស់បុរាណ","តែឆុងស្រស់ សាមញ្ញ ស្រាល និងស្រស់ស្រាយ។"]
+  ["តែស្រស់បុរាណ","តែឆុងស្រស់ សាមញ្ញ ស្រាល និងស្រស់ស្រាយ។"],
+  ["តែទឹកដោះគោមាសព្រិល","តែទឹកដោះគោមាស គ្របដោយក្រែមស ដូចព្រិល និងគ្រាប់បូបាមាស។"],
+  ["ឡាតេសូកូឡាសាន់តា","តែទឹកដោះគោសូកូឡាខ្លាំង រចនាបែបបុណ្យណូអែល ស័ក្តិសមសម្រាប់ចែករំលែក និងជូនអំណោយ។"],
+  ["តែការ៉េមព្រិល","តែទឹកដោះគោត្រជាក់ គ្របដោយការ៉េម ដូចព្រិលផ្អែមល្ហែម។"]
 ],
 sig_eye:"ជម្រើសពិសេស",sig_h:"អ្វីដែលកំណត់បទពិសោធន៍ KOI Thé",sig_p:"ភេសជ្ជៈល្បីទាំងបី៖ បូបាមាស ផ្លែផាសិនស្រស់ និងសូកូឡាក្រអូប។",
 tag1:"ពេញនិយមបំផុត",tag2:"ស្រស់ និងផ្លែឈើ",tag3:"ក្រែម និងសម្បូរបែប",
@@ -748,9 +815,16 @@ n_ok:"បានចុះឈ្មោះជោគជ័យ! សូមស្វា
 foot:"KOI Thé (គម្រោងនិស្សិត)៖ បង្កើតសម្រាប់កិច្ចការសាកលវិទ្យាល័យ Branding & Digital Business។ KOI Thé ជាម៉ាករបស់ម្ចាស់កម្មសិទ្ធិ ហើយនេះមិនមែនជាគេហទំព័រផ្លូវការទេ។",
 credit:"រូបថត៖ រូបភាពម៉ាក KOI Thé ប្រើសម្រាប់ការសិក្សាតែប៉ុណ្ណោះ។",
 foot_nav:"តំណភ្ជាប់",follow:"បណ្តាញសង្គម",
-copy:"© 2026 គម្រោងនិស្សិត KOI Thé កម្ពុជា។ សម្រាប់ការសិក្សាតែប៉ុណ្ណោះ។",top_btn:"↑ ទៅខាងលើ",
+copy:"© 2026 គម្រោងនិស្សិត KOI Thé កម្ពុជា · ការបោះពុម្ពបុណ្យណូអែល។ សម្រាប់ការសិក្សាតែប៉ុណ្ណោះ។",top_btn:"↑ ទៅខាងលើ",
 m_sugar:"កម្រិតស្ករ",m_ice:"កម្រិតទឹកកក",ice_reg:"ទឹកកកធម្មតា",ice_less:"ទឹកកកតិច",ice_no:"អត់ទឹកកក",
-m_btn:"រក្សាទុកចំណូលចិត្ត (សាកល្បង)",m_saved:"បានរក្សាទុក! រួចរាល់សម្រាប់ការកុម្ម៉ង់។"
+m_btn:"រក្សាទុកចំណូលចិត្ត (សាកល្បង)",m_saved:"បានរក្សាទុក! រួចរាល់សម្រាប់ការកុម្ម៉ង់។",
+nav_xmas:"🎄 ណូអែល",btn_xmas:"មើលភេសជ្ជៈពិសេសណូអែល",x_eye:"ការបោះពុម្ពបុណ្យណូអែល",x_h:"ភេសជ្ជៈពិសេសបុណ្យណូអែល",
+x_p:"គំនិតភេសជ្ជៈរដូវបុណ្យចំនួនបី ដែលបង្កើតឡើងសម្រាប់គម្រោងនិស្សិតនេះ។ ទាំងនេះមិនមែនជាផលិតផលផ្លូវការរបស់ KOI Thé ទេ។",
+x_note:"*ភេសជ្ជៈគំនិត និងតម្លៃឧទាហរណ៍ សម្រាប់គម្រោងនិស្សិតប៉ុណ្ណោះ។",f_xmas:"🎄 ពិសេសណូអែល",
+xtag1:"ពេញនិយមក្នុងរដូវបុណ្យ",xtag2:"បង្អែមបុណ្យណូអែល",xtag3:"ផ្អែម និងសដូចព្រិល",xnote:"គំនិតមានកំណត់ពេល",
+cd_n:"🎄 នៅសល់ {n} ថ្ងៃទៀត ដល់បុណ្យណូអែល",cd_one:"🎄 នៅសល់ ១ ថ្ងៃទៀត ដល់បុណ្យណូអែល",cd_today:"🎄 រីករាយបុណ្យណូអែលថ្ងៃនេះ!",cd_after:"🎄 រីករាយថ្ងៃឈប់សម្រាកពី KOI Thé!",
+gc_h:"ផ្ញើសារជូនពរបុណ្យណូអែល",gc_p:"សរសេរសារខ្លីៗ ហើយបង្កើតកាតដើម្បីចែករំលែកជាមួយមិត្តភក្តិ។",gc_to:"ជូនចំពោះ",gc_msg:"សារ",gc_btn:"បង្កើតកាត",gc_copy:"ចម្លងសារ",
+gc_title:"រីករាយបុណ្យណូអែល",gc_default:"សូមជូនពរឱ្យអ្នកមានបុណ្យណូអែលដ៏កក់ក្តៅ និងពោរពេញដោយសេចក្តីសុខ!",gc_sign:"— KOI Thé (គំនិតនិស្សិត)",gc_copied:"បានចម្លង!",gc_to_ph:"ឈ្មោះមិត្តភក្តិ",gc_msg_ph:"សរសេរពរបុណ្យណូអែលខ្លីៗ..."
 }};
 
 /* ---------- State ---------- */
@@ -769,6 +843,9 @@ window.addEventListener('load',()=>document.querySelectorAll('img').forEach(i=>{
 
 /* ---------- Menu: [category, drink index, price, photo] ---------- */
 const D=[
+  ["xmas",8,"$3.80",P.goldMilk],
+  ["xmas",9,"$3.90",P.milkCho],
+  ["xmas",10,"$3.90",P.iceCream],
   ["gold",0,"$3.20",P.goldBubble],
   ["gold",1,"$3.30",P.goldMilk],
   ["milk",2,"$3.60",P.jumbo],
@@ -784,7 +861,7 @@ function show(){
   box.innerHTML=D.filter(d=>filter==='all'||d[0]===filter).map(d=>{
     const t=T[lang].drinks[d[1]],cat=T[lang].cat[d[0]];
     return `<article class="card drink" tabindex="0" role="button" data-idx="${d[1]}" data-price="${d[2]}" data-img="${d[3]}">
-      <div class="drink-photo"><img src="${d[3]}" alt="${t[0]}" loading="lazy"><span class="drink-cat-badge">${cat}</span></div>
+      <div class="drink-photo"><img src="${d[3]}" alt="${t[0]}" loading="lazy"><span class="drink-cat-badge ${d[0]}">${cat}</span></div>
       <div class="drink-meta">
         <div><div class="drink-top"><h3>${t[0]}</h3><span class="price">${d[2]}</span></div><p>${t[1]}</p></div>
         <span class="customize-hint">${T[lang].hint}</span>
@@ -840,6 +917,66 @@ document.querySelectorAll('.tile').forEach(t=>{
 document.getElementById('lbClose').onclick=()=>lb.close();
 lb.onclick=e=>{if(e.target===lb)lb.close()};
 
+/* ---------- Christmas: specials, countdown, greeting card, snow ---------- */
+const XM=[[8,P.goldMilk,"$3.80","xtag1"],[9,P.milkCho,"$3.90","xtag2"],[10,P.iceCream,"$3.90","xtag3"]];
+function xmasCards(){
+  document.getElementById('xmasCards').innerHTML=XM.map(x=>{
+    const t=T[lang].drinks[x[0]];
+    return `<div class="card sig-card"><div class="sig-img"><img src="${x[1]}" alt="${t[0]}" loading="lazy"></div>
+      <div class="sig-body"><div><span class="tag red">${T[lang][x[3]]}</span><h3>${t[0]}</h3><p>${t[1]}</p></div>
+      <div class="sig-note"><span>${T[lang].xnote}</span><strong>${x[2]}*</strong></div></div></div>`}).join('');
+}
+function xmasText(){
+  const n=new Date(),y=n.getFullYear(),today=new Date(y,n.getMonth(),n.getDate());
+  let days=Math.round((new Date(y,11,25)-today)/864e5);
+  if(days<0)return T[lang].cd_after;
+  if(days===0)return T[lang].cd_today;
+  return days===1?T[lang].cd_one:T[lang].cd_n.replace('{n}',days);
+}
+function renderCard(){
+  const t=T[lang],to=document.getElementById('gt').value.trim();
+  const m=document.getElementById('gm').value.trim()||t.gc_default;
+  const title=t.gc_title+(to?(lang==='en'?', ':' ')+to:'')+'!';
+  const x=document.getElementById('xcard');
+  const h=document.createElement('h4');h.textContent=title;
+  const p=document.createElement('p');p.textContent=m;
+  const s=document.createElement('small');s.textContent=t.gc_sign;
+  x.replaceChildren(h,p,s);
+  x.dataset.text=title+'\n'+m+'\n'+t.gc_sign;
+  document.getElementById('gcOk').textContent='';
+}
+document.getElementById('gcBtn').onclick=renderCard;
+document.getElementById('gcCopy').onclick=async()=>{
+  try{await navigator.clipboard.writeText(document.getElementById('xcard').dataset.text);
+      document.getElementById('gcOk').textContent=T[lang].gc_copied}catch(e){}
+};
+
+const cv=document.getElementById('snow'),cx=cv.getContext('2d'),sb=document.getElementById('snowBtn');
+let flakes=[],snowOn=true,raf=0;
+try{snowOn=localStorage.getItem('koi-snow')!=='off'}catch(e){}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)snowOn=false;
+function sizeSnow(){
+  cv.width=innerWidth;cv.height=innerHeight;
+  flakes=Array.from({length:Math.min(90,Math.floor(innerWidth/14))},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,r:Math.random()*2.6+.9,s:Math.random()*.9+.4,d:Math.random()*6.28}));
+}
+function tickSnow(){
+  cx.clearRect(0,0,cv.width,cv.height);
+  cx.fillStyle=root.dataset.theme==='dark'?'rgba(255,255,255,.85)':'rgba(110,150,200,.6)';
+  flakes.forEach(f=>{f.y+=f.s;f.d+=.01;f.x+=Math.sin(f.d)*.5;
+    if(f.y>cv.height+5){f.y=-5;f.x=Math.random()*cv.width}
+    cx.beginPath();cx.arc(f.x,f.y,f.r,0,6.3);cx.fill()});
+  raf=requestAnimationFrame(tickSnow);
+}
+function snowUpdate(){
+  cancelAnimationFrame(raf);
+  cv.style.display=snowOn?'block':'none';
+  sb.setAttribute('aria-pressed',snowOn);
+  if(snowOn){sizeSnow();tickSnow()}
+}
+sb.onclick=()=>{snowOn=!snowOn;try{localStorage.setItem('koi-snow',snowOn?'on':'off')}catch(e){}snowUpdate()};
+addEventListener('resize',()=>{if(snowOn)sizeSnow()});
+snowUpdate();
+
 /* ---------- Language ---------- */
 const lbtn=document.getElementById('lang');
 function applyLang(){
@@ -847,10 +984,13 @@ function applyLang(){
   document.querySelectorAll('[data-i18n]').forEach(el=>{const v=T[lang][el.dataset.i18n];if(v!==undefined)el.innerHTML=v});
   document.title=T[lang].title;
   metaDesc.content=T[lang].desc;
-  ogTitle.content=lang==='km'?"KOI Thé កម្ពុជា | តែបូបាមាស":"KOI Thé Cambodia | Golden Bubble Tea";
+  ogTitle.content=lang==='km'?"KOI Thé កម្ពុជា | បុណ្យណូអែល":"KOI Thé Cambodia | Christmas Edition";
   lbtn.textContent=lang==='en'?'ខ្មែរ':'EN';
   lbtn.setAttribute('aria-label',lang==='en'?'Switch language to Khmer':'Switch language to English');
-  show();
+  show();xmasCards();renderCard();
+  document.getElementById('count').textContent=xmasText();
+  document.getElementById('gt').placeholder=T[lang].gc_to_ph;
+  document.getElementById('gm').placeholder=T[lang].gc_msg_ph;
   document.getElementById('ok').textContent='';
   document.getElementById('nok').textContent='';
   ['en','ee','em','ene'].forEach(i=>document.getElementById(i).textContent='');
@@ -887,5 +1027,6 @@ document.getElementById('newsForm').onsubmit=e=>{
   if(!err)e.target.reset();
 };
 </script>
+<script src="shop.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,71 @@
+/* ===== KOI Thé shop: cart, checkout, account (loads after index styles) ===== */
+#cartBtn,#acctBtn{position:relative;background:rgba(255,255,255,.05);border:1.5px solid rgba(227,168,23,.45);color:var(--gold);cursor:pointer;border-radius:99px;height:40px;min-width:40px;padding:0 10px;font:inherit;font-size:1.05rem;font-weight:800;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;line-height:1;transition:all .2s}
+#cartBtn:hover,#acctBtn:hover{background:var(--gold);color:#141210;border-color:var(--gold)}
+#acctBtn.on{background:var(--gold);color:#141210;border-color:var(--gold)}
+#cartCount{position:absolute;top:-6px;right:-6px;background:#C8102E;color:#fff;border-radius:99px;font-size:.7rem;min-width:19px;height:19px;display:grid;place-items:center;padding:0 5px;font-weight:800}
+#cartCount:empty{display:none}
+@media(max-width:1320px){
+  #burger{display:block}
+  nav ul{display:none;position:absolute;top:72px;left:0;right:0;background:#12100E;flex-direction:column;padding:20px 24px;border-bottom:1px solid #2E2923}
+  nav ul.open{display:flex}
+}
+
+/* Panels */
+dialog.panel{border:1px solid var(--border);background:var(--surface);color:var(--text);padding:0;border-radius:24px;box-shadow:0 28px 60px rgba(0,0,0,.45);margin:auto;width:min(520px,94vw);max-height:92dvh;overflow:auto}
+dialog.panel[open]{display:block}
+dialog#cartPanel{margin:0 0 0 auto;height:100dvh;max-height:100dvh;width:min(430px,100%);border-radius:24px 0 0 24px}
+dialog#cartPanel[open]{display:flex;flex-direction:column}
+.panel-head{display:flex;justify-content:space-between;align-items:center;padding:22px 24px 14px;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--surface);z-index:2}
+.panel-head h3{font-size:1.35rem;margin:0}
+.panel-body{padding:20px 24px;display:grid;gap:14px;align-content:start}
+#cartPanel .panel-body{flex:1;overflow:auto}
+.panel-foot{padding:16px 24px 22px;border-top:1px solid var(--border);display:grid;gap:12px}
+.panel-body h4{font-size:1.05rem;color:var(--head)}
+dialog.panel label{color:var(--head)}
+dialog.panel input,dialog.panel textarea{background:var(--bg);color:var(--text);border-color:var(--input-border)}
+dialog.panel input[type=radio]{width:auto;accent-color:var(--gold)}
+dialog.panel .err{color:#C62828}
+.empty{opacity:.8;padding:24px 0;text-align:center}
+.demo{font-size:.82rem;opacity:.75}
+
+/* Cart rows */
+.cart-row{display:grid;grid-template-columns:60px 1fr auto;gap:12px;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--border)}
+.cart-row img{width:60px;height:60px;border-radius:12px;object-fit:cover;background:var(--bg)}
+.cart-row .ci{display:grid;gap:4px}
+.cart-row small{opacity:.8}
+.cart-row .cp{display:grid;gap:6px;text-align:right}
+.cart-row b{color:var(--price);font-family:'Bricolage Grotesque',sans-serif}
+.lnk{background:none;border:0;color:var(--price);cursor:pointer;font:inherit;font-size:.82rem;text-decoration:underline}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--border);border-radius:99px;overflow:hidden;width:max-content}
+.qty button{width:32px;height:32px;border:0;background:var(--bg);color:var(--head);cursor:pointer;font-size:1.1rem;font-weight:700}
+.qty button:hover{background:var(--gold);color:#141210}
+.qty span{min-width:30px;text-align:center;font-weight:700}
+.line{display:flex;justify-content:space-between;gap:10px}
+.line.total{font-weight:800;font-size:1.1rem;color:var(--head);border-top:1px solid var(--border);padding-top:10px}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.btn.ghost{background:transparent;color:var(--head);border-color:var(--border)}
+.btn.ghost:hover{border-color:var(--gold);box-shadow:none}
+.or{text-align:center;font-size:.85rem;opacity:.8}
+
+/* Checkout */
+.opts{display:grid;gap:10px}
+.lbl{font-weight:700;font-size:.92rem;color:var(--head)}
+dialog.panel label.pay-opt{display:flex;align-items:center;gap:12px;margin:0;padding:12px 14px;border:1.5px solid var(--border);border-radius:14px;cursor:pointer;font-weight:600;color:var(--text)}
+dialog.panel label.pay-opt:has(input:checked){border-color:var(--gold);background:rgba(227,168,23,.12)}
+.sum{display:grid;gap:8px;background:var(--bg);border-radius:14px;padding:14px 16px}
+.done{text-align:center;display:grid;gap:12px;justify-items:center}
+.done .tick{width:64px;height:64px;border-radius:50%;background:var(--gold);color:#141210;display:grid;place-items:center;font-size:2rem;font-weight:800}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.chip{padding:5px 12px;border-radius:99px;border:1.5px solid var(--border);font-size:.8rem;font-weight:700}
+.chip.on{background:var(--gold);border-color:var(--gold);color:#141210}
+.ord{display:grid;gap:4px;padding:12px 14px;border:1px solid var(--border);border-radius:14px;background:var(--bg)}
+.ord .top{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.ord small{opacity:.8}
+
+/* Drink modal add-to-cart row */
+.add-row{display:flex;gap:12px;align-items:center;margin-top:6px}
+.add-row .btn{flex:1;padding:12px 18px}
+
+/* Toast */
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#141210;color:var(--gold);border:1px solid var(--gold);padding:12px 22px;border-radius:99px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:9999}
+#toast.show{opacity:1;transform:translate(-50%,0)}

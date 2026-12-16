@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>KOI Thé Cambodia | Member Login (Student Project)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Noto+Sans+Khmer:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+(function(){
+  var t;
+  try{t=localStorage.getItem('koi-theme')}catch(e){}
+  if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+  document.documentElement.dataset.theme=t;
+
+  var l;
+  try{l=localStorage.getItem('koi-lang')}catch(e){}
+  if(l==='km'||l==='en')document.documentElement.lang=l;
+})();
+</script>
+<style>
+:root{
+  --gold:#E3A817;--gold-light:#F6CA4E;--gold-dark:#B8820A;
+  --r:22px;--bg:#FBF5E8;--surface:#FFFFFF;--text:#36302A;--head:#141210;
+  --border:#EADFC8;--price:#B8820A;--deep:#12100E;--input-border:#D9CDB0;
+  --shadow:0 12px 32px -8px rgba(20,18,16,.08);
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#12100E;--surface:#1F1B17;--text:#E6DCCB;--head:#FFFFFF;
+  --border:#342E27;--price:#F4BE35;--deep:#0A0807;--input-border:#443C33;
+  --shadow:0 12px 32px -8px rgba(0,0,0,.45);
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0}
+body{
+  font-family:'DM Sans','Noto Sans Khmer',system-ui,sans-serif;
+  color:var(--text);background:var(--bg);min-height:100dvh;
+  display:grid;grid-template-rows:auto 1fr;line-height:1.65;
+}
+html[lang="km"] body{font-family:'Noto Sans Khmer','DM Sans',system-ui,sans-serif;line-height:1.9}
+h1,h2,h3{font-family:'Bricolage Grotesque','Noto Sans Khmer',Georgia,sans-serif;color:var(--head);line-height:1.15}
+html[lang="km"] h1,html[lang="km"] h2,html[lang="km"] h3{font-family:'Noto Sans Khmer',sans-serif;line-height:1.45}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+nav{
+  background:rgba(18,16,14,.94);backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(227,168,23,.15);
+}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:'Bricolage Grotesque';font-weight:800;font-size:1.5rem;
+  color:#fff;text-decoration:none;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--gold-light),var(--gold-dark));
+  color:#141210;display:grid;place-items:center;font-weight:800;font-size:1.1rem;
+}
+.logo span{color:var(--gold)}
+.logo .logo-mark{color:#141210}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.icon-btn{
+  background:rgba(255,255,255,.05);border:1.5px solid rgba(227,168,23,.45);
+  color:var(--gold);cursor:pointer;border-radius:99px;height:40px;
+  padding:0 14px;font:inherit;font-weight:700;font-size:.88rem;
+  display:inline-flex;align-items:center;justify-content:center;
+  text-decoration:none;transition:all .2s;
+}
+.icon-btn:hover{background:var(--gold);color:#141210;border-color:var(--gold)}
+
+main{display:grid;place-items:center;padding:48px 20px}
+.auth-card{
+  width:min(460px,100%);background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--r);padding:32px;box-shadow:var(--shadow);display:grid;gap:20px;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:.78rem;
+  font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--price);
+}
+.tabs{
+  display:grid;grid-template-columns:1fr 1fr;gap:8px;
+  background:var(--bg);padding:6px;border-radius:99px;border:1px solid var(--border);
+}
+.tabs button{
+  border:0;background:transparent;color:var(--head);padding:10px 14px;
+  border-radius:99px;font:inherit;font-weight:700;font-size:.92rem;cursor:pointer;
+}
+.tabs button[aria-selected="true"]{background:var(--gold);color:#141210}
+
+form{display:grid;gap:14px}
+label{display:block;font-weight:700;font-size:.9rem;color:var(--head);margin-bottom:5px}
+input{
+  width:100%;padding:12px 15px;border:1.5px solid var(--input-border);
+  border-radius:14px;font:inherit;background:var(--bg);color:var(--text);
+}
+input:focus{border-color:var(--gold);outline:none}
+.err{color:#FF8A80;font-size:.83rem;min-height:1.1em;margin-top:4px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;width:100%;
+  padding:13px 22px;border-radius:99px;
+  background:linear-gradient(135deg,var(--gold-light),var(--gold));
+  color:#141210;border:2px solid var(--gold);cursor:pointer;
+  font:inherit;font-weight:700;font-size:1rem;text-decoration:none;
+  transition:transform .2s,box-shadow .2s;
+}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(227,168,23,.28)}
+.btn.ghost{background:transparent;color:var(--head);border-color:var(--border)}
+.btn.ghost:hover{border-color:var(--gold);box-shadow:none}
+.demo-note{font-size:.82rem;opacity:.75;text-align:center}
+.back-row{display:flex;justify-content:center}
+</style>
+</head>
+<body>
+<nav aria-label="Login navigation">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span class="logo-mark">K</span>KOI <span>Thé</span></a>
+    <div class="nav-actions">
+      <button class="icon-btn" id="langBtn" type="button">ខ្មែរ</button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme">☾</button>
+      <a class="icon-btn" href="index.html" id="homeLink">← Menu</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <section class="auth-card" aria-labelledby="authTitle">
+    <div>
+      <span class="eyebrow" id="eyebrowText">KOI Club · Student Demo</span>
+      <h1 id="authTitle" style="font-size:1.85rem;margin-top:6px">Welcome back</h1>
+      <p id="authSub" style="margin-top:6px;font-size:.94rem;opacity:.88">Sign in or create a demo account to save your details and view orders.</p>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" id="tabLogin" aria-selected="true">Log in</button>
+      <button type="button" role="tab" id="tabSignup" aria-selected="false">Sign up</button>
+    </div>
+
+    <!-- Login Form -->
+    <form id="loginForm" novalidate>
+      <div>
+        <label for="lEmail" id="lblLEmail">Email Address</label>
+        <input id="lEmail" type="email" autocomplete="email" placeholder="you@example.com">
+        <div class="err" id="errLEmail"></div>
+      </div>
+      <div>
+        <label for="lPass" id="lblLPass">Password</label>
+        <input id="lPass" type="password" autocomplete="current-password" placeholder="••••••••">
+        <div class="err" id="errLPass"></div>
+      </div>
+      <button class="btn" type="submit" id="btnLoginSubmit">Log in</button>
+    </form>
+
+    <!-- Sign Up Form -->
+    <form id="signupForm" hidden novalidate>
+      <div>
+        <label for="sName" id="lblSName">Full Name</label>
+        <input id="sName" type="text" autocomplete="name" placeholder="Sokha Chan">
+        <div class="err" id="errSName"></div>
+      </div>
+      <div>
+        <label for="sPhone" id="lblSPhone">Phone Number</label>
+        <input id="sPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="012 345 678">
+        <div class="err" id="errSPhone"></div>
+      </div>
+      <div>
+        <label for="sEmail" id="lblSEmail">Email Address</label>
+        <input id="sEmail" type="email" autocomplete="email" placeholder="you@example.com">
+        <div class="err" id="errSEmail"></div>
+      </div>
+      <div>
+        <label for="sPass" id="lblSPass">Password</label>
+        <input id="sPass" type="password" autocomplete="new-password" placeholder="At least 4 characters">
+        <div class="err" id="errSPass"></div>
+      </div>
+      <button class="btn" type="submit" id="btnSignupSubmit">Create Account</button>
+    </form>
+
+    <p class="demo-note" id="demoNote">Demo only: accounts are stored locally in your browser (localStorage) for this university project.</p>
+    <div class="back-row">
+      <a class="btn ghost" href="index.html" id="backBtn">Back to KOI Thé</a>
+    </div>
+  </section>
+</main>
+
+<script>
+(() => {
+  'use strict';
+  const TXT = {
+    en: {
+      title: 'KOI Thé Cambodia | Member Login (Student Project)',
+      eyebrow: 'KOI Club · Student Demo',
+      loginH: 'Welcome back',
+      loginSub: 'Sign in to continue ordering or view your order history.',
+      signupH: 'Create an account',
+      signupSub: 'Sign up once so checkout can prefill your name and phone.',
+      tabLogin: 'Log in',
+      tabSignup: 'Sign up',
+      email: 'Email Address',
+      pass: 'Password',
+      name: 'Full Name',
+      phone: 'Phone Number',
+      loginBtn: 'Log in',
+      signupBtn: 'Create Account',
+      home: '← Menu',
+      back: 'Back to KOI Thé',
+      demo: 'Demo only: accounts are stored locally in your browser (localStorage) for this university project.',
+      eEmail: 'Please enter a valid email address.',
+      ePass: 'Please enter at least 4 characters.',
+      eName: 'Please enter your full name.',
+      ePhone: 'Enter a valid phone number (8–10 digits).',
+      eNotFound: 'No account found with this email. Switch to Sign up first.',
+      eWrongPass: 'Incorrect password for this account.',
+      eExists: 'An account with this email already exists. Try logging in.'
+    },
+    km: {
+      title: 'KOI Thé កម្ពុជា | ចូលគណនី (គម្រោងនិស្សិត)',
+      eyebrow: 'ក្លឹប KOI · គម្រោងសាកល្បង',
+      loginH: 'សូមស្វាគមន៍ការត្រឡប់មកវិញ',
+      loginSub: 'ចូលគណនីដើម្បីបន្តកុម្ម៉ង់ ឬមើលប្រវត្តិការកុម្ម៉ង់របស់អ្នក។',
+      signupH: 'បង្កើតគណនីថ្មី',
+      signupSub: 'ចុះឈ្មោះម្តង ដើម្បីបំពេញឈ្មោះ និងលេខទូរស័ព្ទដោយស្វ័យប្រវត្តិពេលទូទាត់។',
+      tabLogin: 'ចូលគណនី',
+      tabSignup: 'ចុះឈ្មោះ',
+      email: 'អាសយដ្ឋានអ៊ីមែល',
+      pass: 'ពាក្យសម្ងាត់',
+      name: 'ឈ្មោះពេញ',
+      phone: 'លេខទូរស័ព្ទ',
+      loginBtn: 'ចូលគណនី',
+      signupBtn: 'បង្កើតគណនី',
+      home: '← ម៉ឺនុយ',
+      back: 'ត្រឡប់ទៅ KOI Thé',
+      demo: 'សម្រាប់បង្ហាញតែប៉ុណ្ណោះ៖ គណនីត្រូវបានរក្សាទុកក្នុងកម្មវិធីរុករក (localStorage) សម្រាប់គម្រោងនិស្សិត។',
+      eEmail: 'សូមបញ្ចូលអាសយដ្ឋានអ៊ីមែលឲ្យត្រឹមត្រូវ។',
+      ePass: 'ពាក្យសម្ងាត់ត្រូវមានយ៉ាងតិច ៤ តួអក្សរ។',
+      eName: 'សូមបញ្ចូលឈ្មោះពេញរបស់អ្នក។',
+      ePhone: 'សូមបញ្ចូលលេខទូរស័ព្ទឲ្យត្រឹមត្រូវ (៨-១០ ខ្ទង់)។',
+      eNotFound: 'រកមិនឃើញគណនីជាមួយអ៊ីមែលនេះទេ។ សូមជ្រើសរើស «ចុះឈ្មោះ» ជាមុន។',
+      eWrongPass: 'ពាក្យសម្ងាត់មិនត្រឹមត្រូវទេ។',
+      eExists: 'អ៊ីមែលនេះមានគណនីរួចហើយ។ សូមសាកល្បងចូលគណនី។'
+    }
+  };
+
+  let lang = document.documentElement.lang === 'km' ? 'km' : 'en';
+  let mode = 'login';
+  const t = k => TXT[lang][k];
+
+  const lsGet = (k, d) => {
+    try { const v = JSON.parse(localStorage.getItem(k)); return v === null ? d : v; }
+    catch (e) { return d; }
+  };
+  const lsSet = (k, v) => {
+    try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {}
+  };
+
+  const tabLogin = document.getElementById('tabLogin');
+  const tabSignup = document.getElementById('tabSignup');
+  const loginForm = document.getElementById('loginForm');
+  const signupForm = document.getElementById('signupForm');
+
+  function clearErrors() {
+    document.querySelectorAll('.err').forEach(el => { el.textContent = ''; });
+  }
+
+  function setMode(nextMode) {
+    mode = nextMode;
+    const isLogin = mode === 'login';
+    tabLogin.setAttribute('aria-selected', String(isLogin));
+    tabSignup.setAttribute('aria-selected', String(!isLogin));
+    loginForm.hidden = !isLogin;
+    signupForm.hidden = isLogin;
+    document.getElementById('authTitle').textContent = isLogin ? t('loginH') : t('signupH');
+    document.getElementById('authSub').textContent = isLogin ? t('loginSub') : t('signupSub');
+    clearErrors();
+  }
+
+  function applyLang() {
+    document.documentElement.lang = lang;
+    document.title = t('title');
+    document.getElementById('langBtn').textContent = lang === 'en' ? 'ខ្មែរ' : 'EN';
+    document.getElementById('eyebrowText').textContent = t('eyebrow');
+    tabLogin.textContent = t('tabLogin');
+    tabSignup.textContent = t('tabSignup');
+    document.getElementById('lblLEmail').textContent = t('email');
+    document.getElementById('lblLPass').textContent = t('pass');
+    document.getElementById('btnLoginSubmit').textContent = t('loginBtn');
+    document.getElementById('lblSName').textContent = t('name');
+    document.getElementById('lblSPhone').textContent = t('phone');
+    document.getElementById('lblSEmail').textContent = t('email');
+    document.getElementById('lblSPass').textContent = t('pass');
+    document.getElementById('btnSignupSubmit').textContent = t('signupBtn');
+    document.getElementById('homeLink').textContent = t('home');
+    document.getElementById('backBtn').textContent = t('back');
+    document.getElementById('demoNote').textContent = t('demo');
+    setMode(mode);
+  }
+
+  tabLogin.addEventListener('click', () => setMode('login'));
+  tabSignup.addEventListener('click', () => setMode('signup'));
+
+  document.getElementById('langBtn').addEventListener('click', () => {
+    lang = lang === 'en' ? 'km' : 'en';
+    try { localStorage.setItem('koi-lang', lang); } catch (e) {}
+    applyLang();
+  });
+
+  const themeBtn = document.getElementById('themeBtn');
+  function paintTheme() {
+    const dark = document.documentElement.dataset.theme === 'dark';
+    themeBtn.textContent = dark ? '☀' : '☾';
+  }
+  themeBtn.addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('koi-theme', next); } catch (e) {}
+    paintTheme();
+  });
+
+  function finishAuth(userObj) {
+    lsSet('koi-session', { name: userObj.name, email: userObj.email });
+    const next = new URLSearchParams(location.search).get('next');
+    location.href = next === 'checkout' ? 'index.html?next=checkout' : 'index.html';
+  }
+
+  loginForm.addEventListener('submit', e => {
+    e.preventDefault();
+    clearErrors();
+    const email = document.getElementById('lEmail').value.trim().toLowerCase();
+    const pass = document.getElementById('lPass').value;
+
+    const eEm = !/^\S+@\S+\.\S+$/.test(email) ? t('eEmail') : '';
+    const ePw = pass.length < 4 ? t('ePass') : '';
+    document.getElementById('errLEmail').textContent = eEm;
+    document.getElementById('errLPass').textContent = ePw;
+    if (eEm || ePw) return;
+
+    const users = lsGet('koi-users', {});
+    const found = users[email];
+    if (!found) {
+      document.getElementById('errLEmail').textContent = t('eNotFound');
+      return;
+    }
+    if (found.password !== pass) {
+      document.getElementById('errLPass').textContent = t('eWrongPass');
+      return;
+    }
+    finishAuth({ name: found.name, email });
+  });
+
+  signupForm.addEventListener('submit', e => {
+    e.preventDefault();
+    clearErrors();
+    const name = document.getElementById('sName').value.trim();
+    const phone = document.getElementById('sPhone').value.trim();
+    const email = document.getElementById('sEmail').value.trim().toLowerCase();
+    const pass = document.getElementById('sPass').value;
+    const digits = phone.replace(/\D/g, '');
+
+    const eNm = name.length < 2 ? t('eName') : '';
+    const ePh = (digits.length < 8 || digits.length > 10) ? t('ePhone') : '';
+    const eEm = !/^\S+@\S+\.\S+$/.test(email) ? t('eEmail') : '';
+    const ePw = pass.length < 4 ? t('ePass') : '';
+
+    document.getElementById('errSName').textContent = eNm;
+    document.getElementById('errSPhone').textContent = ePh;
+    document.getElementById('errSEmail').textContent = eEm;
+    document.getElementById('errSPass').textContent = ePw;
+    if (eNm || ePh || eEm || ePw) return;
+
+    const users = lsGet('koi-users', {});
+    if (users[email]) {
+      document.getElementById('errSEmail').textContent = t('eExists');
+      return;
+    }
+
+    users[email] = { name, phone, password: pass };
+    lsSet('koi-users', users);
+    finishAuth({ name, email });
+  });
+
+  paintTheme();
+  applyLang();
+})();
+</script>
+</body>
+</html>
